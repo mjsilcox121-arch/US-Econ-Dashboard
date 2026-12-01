@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T03:09:08Z",
+  "updated": "2026-12-01T09:45:50Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -21,15 +21,7 @@
       "change": {
         "text": "\u2193 from 4.2%",
         "sign": "pos"
-      },
-      "news": [
-        {
-          "title": "US adds 165,000 jobs in October",
-          "url": "https://www.arkansasonline.com/news/2026/nov/07/us-adds-165000-jobs-in-october/",
-          "source": "Arkansas Online",
-          "date": "2026-11-07"
-        }
-      ]
+      }
     },
     "cpi": {
       "value": 3.7172,
@@ -97,7 +89,7 @@
     },
     "ffr": {
       "value": 3.88,
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "label": "Nov 2026",
       "display": "3.88%",
       "reading": "Nov 2026: 3.88%, unchanged from 3.88% in Nov 2026 \u2014 its highest reading in 12 months.",
@@ -127,13 +119,13 @@
       ]
     },
     "ten": {
-      "value": 4.85,
-      "date": "2026-11-25",
+      "value": 4.94,
+      "date": "2026-11-27",
       "label": "Nov 2026",
-      "display": "4.85%",
-      "reading": "Nov 2026: 4.85%, down from 4.91% in Nov 2026 \u2014 its lowest reading in 12 months.",
+      "display": "4.94%",
+      "reading": "Nov 2026: 4.94%, up from 4.85% in Nov 2026.",
       "change": {
-        "text": "\u2193 from 4.91%",
+        "text": "\u2191 from 4.85%",
         "sign": "flat"
       }
     },
@@ -235,16 +227,22 @@
       ]
     },
     "sp500": {
-      "value": 7182.78,
-      "date": "2026-11-25",
+      "value": 7344.73,
+      "date": "2026-11-30",
       "label": "Nov 2026",
-      "display": "7,183",
-      "reading": "Nov 2026: 7,183, down from 7,580 in Oct 2026.",
+      "display": "7,345",
+      "reading": "Nov 2026: 7,345, down from 7,580 in Oct 2026.",
       "change": {
-        "text": "\u2191 4.9% YTD",
+        "text": "\u2191 7.3% YTD",
         "sign": "pos"
       },
       "news": [
+        {
+          "title": "The S&P 500 Will Surge 23% by the End of 2027, Deutsche Bank Predicts",
+          "url": "https://www.businessinsider.com/stock-market-outlook-sp500-target-ai-productivity-2026-11",
+          "source": "Business Insider",
+          "date": "2026-11-27"
+        },
         {
           "title": "Stocks Could Fall 20% As Huang Fails to Revive AI Boom, Research Firm Warns",
           "url": "https://www.businessinsider.com/stock-market-drop-sp500-prediction-jensen-huang-ai-bubble-2026-11",
@@ -252,27 +250,21 @@
           "date": "2026-11-27"
         },
         {
-          "title": "Nvidia whiplash shows how much investors\u2019 financial futures depend on tech as the AI boom falters",
-          "url": "https://fortune.com/2026/11/25/retirement-investors-tech-stocks-nasdaq-sp500-jensen-huang-ai-trade/",
-          "source": "Fortune",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "How major US stock indexes fared Wednesday 11",
-          "url": "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-wednesday-11-25-2026/",
+          "title": "How major US stock indexes fared Monday 11",
+          "url": "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026/",
           "source": "WTOP",
-          "date": "2026-11-25"
+          "date": "2026-11-30"
         }
       ]
     },
     "nasdaq": {
-      "value": 23585.8,
-      "date": "2026-11-25",
+      "value": 24479.21,
+      "date": "2026-11-30",
       "label": "Nov 2026",
-      "display": "23,586",
-      "reading": "Nov 2026: 23,586, down from 25,437 in Oct 2026.",
+      "display": "24,479",
+      "reading": "Nov 2026: 24,479, down from 25,437 in Oct 2026.",
       "change": {
-        "text": "\u2191 1.5% YTD",
+        "text": "\u2191 5.3% YTD",
         "sign": "pos"
       },
       "news": [
@@ -283,47 +275,47 @@
           "date": "2026-11-23"
         },
         {
-          "title": "Stocks turn volatile as Jensen Huang rebound rally fades",
-          "url": "https://www.cbsnews.com/news/stocks-jensen-huang-bounce-ai-tariffs/",
-          "source": "CBS News",
-          "date": "2026-11-25"
+          "title": "Stocks Bounced On Friday To Hit One-Year High After Turbulent Week Of Tech Drama",
+          "url": "https://www.ibtimes.com/stocks-best-week-tech-shares-rebound-3810262",
+          "source": "International Business Times",
+          "date": "2026-11-27"
         },
         {
-          "title": "Nasdaq surges 6.5% in second-largest one-day gain ever as Nvidia leads tech, AI stocks higher",
-          "url": "https://nypost.com/2026/11/23/business/nasdaq-surges-6-5-in-second-largest-one-day-gain-ever-as-nvidia-leads-tech-ai-stocks-higher/",
+          "title": "Nasdaq marks best week in 7 months as tech stocks rebound",
+          "url": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/",
           "source": "New York Post",
-          "date": "2026-11-23"
+          "date": "2026-11-27"
         }
       ]
     },
     "dow": {
-      "value": 50774.94,
-      "date": "2026-11-27",
+      "value": 50823.73,
+      "date": "2026-11-30",
       "label": "Nov 2026",
-      "display": "50,775",
-      "reading": "Nov 2026: 50,775, down from 51,770 in Oct 2026.",
+      "display": "50,824",
+      "reading": "Nov 2026: 50,824, down from 51,770 in Oct 2026.",
       "change": {
-        "text": "\u2191 5.6% YTD",
+        "text": "\u2191 5.7% YTD",
         "sign": "pos"
       },
       "news": [
+        {
+          "title": "Josh Brown lost a bet on Disney. It is now on his Best Stocks in the Market list",
+          "url": "https://www.cnbc.com/2026/11/27/josh-brown-lost-a-bet-on-disney-it-is-now-on-his-best-stocks-in-the-market-list.html",
+          "source": "CNBC",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+          "url": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/",
+          "source": "Investor's Business Daily",
+          "date": "2026-11-28"
+        },
         {
           "title": "Wall Street Futures Point to Sharp Losses as Technology Stocks Face Renewed Selling Pressure: Dow Jones, S&P, Nasdaq",
           "url": "https://www.europesays.com/3400106/",
           "source": "EUROPE SAYS",
           "date": "2026-11-25"
-        },
-        {
-          "title": "Dow Jones Futures: Tech Stocks, Nvidia Snap Back On Jensen Huang's Return; Elon Musk-Led SpaceX, Tesla Rally",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq-nvidia-jensen-huang-elon-musk-spacex-tesla/",
-          "source": "Investor's Business Daily",
-          "date": "2026-11-23"
-        },
-        {
-          "title": "Dow, S&P 500 enter correction as Nasdaq plunges in AI stock sell",
-          "url": "https://www.breitbart.com/news/dow-sp-500-enter-correction-as-nasdaq-plunges-in-ai-stock-sell-off/",
-          "source": "Breitbart News Network",
-          "date": "2026-11-20"
         }
       ]
     }
@@ -6224,7 +6216,8 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-27"
       ],
       "values": [
         0.06,
@@ -10574,6 +10567,7 @@
         3.88,
         3.88,
         3.88,
+        3.88,
         3.88
       ],
       "freq": "monthly"
@@ -13555,7 +13549,8 @@
         "2026-11-20",
         "2026-11-23",
         "2026-11-24",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-11-27"
       ],
       "values": [
         2.12,
@@ -16533,7 +16528,8 @@
         4.92,
         4.92,
         4.91,
-        4.85
+        4.85,
+        4.94
       ],
       "freq": "monthly"
     },
@@ -17992,7 +17988,6 @@
     },
     "sp500": {
       "dates": [
-        "2016-11-30",
         "2016-12-30",
         "2017-01-31",
         "2017-02-28",
@@ -18112,10 +18107,9 @@
         "2026-08-31",
         "2026-09-30",
         "2026-10-30",
-        "2026-11-25"
+        "2026-11-30"
       ],
       "values": [
-        2198.81,
         2238.83,
         2278.87,
         2363.64,
@@ -18235,7 +18229,7 @@
         7686.14,
         7651.54,
         7580.07,
-        7182.78
+        7344.73
       ],
       "freq": "monthly"
     },
@@ -18383,7 +18377,7 @@
         "2026-08-31",
         "2026-09-30",
         "2026-10-30",
-        "2026-11-25"
+        "2026-11-30"
       ],
       "values": [
         4635.24,
@@ -18528,13 +18522,12 @@
         26370.89,
         26861.06,
         25437.0,
-        23585.8
+        24479.21
       ],
       "freq": "monthly"
     },
     "dow": {
       "dates": [
-        "2016-11-30",
         "2016-12-30",
         "2017-01-31",
         "2017-02-28",
@@ -18654,10 +18647,9 @@
         "2026-08-31",
         "2026-09-30",
         "2026-10-30",
-        "2026-11-27"
+        "2026-11-30"
       ],
       "values": [
-        19123.58,
         19762.6,
         19864.09,
         20812.24,
@@ -18777,7 +18769,7 @@
         53185.9,
         50906.05,
         51770.31,
-        50774.94
+        50823.73
       ],
       "freq": "monthly"
     }
