@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:45:50Z",
+  "updated": "2026-12-02T16:37:00Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -10,7 +10,15 @@
       "change": {
         "text": "\u2191 from +2.2%",
         "sign": "pos"
-      }
+      },
+      "news": [
+        {
+          "title": "Top Obama economist: Actually, the US economy is booming",
+          "url": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4818837/top-obama-economist-actually-the-us-economy-is-booming/",
+          "source": "Washington Examiner",
+          "date": "2026-12-01"
+        }
+      ]
     },
     "unemp": {
       "value": 4.1,
@@ -35,22 +43,22 @@
       },
       "news": [
         {
-          "title": "Austan Goolsbee calls inflation report 'borderline disturbing' as Fed weighs more hikes",
-          "url": "https://www.cnbc.com/2026/11/11/goolsbee-october-inflation-fed-rates-disturbing-distressing.html",
-          "source": "CNBC",
-          "date": "2026-11-11"
+          "title": "Inflation slows, Consumer Price Index falls in October",
+          "url": "https://www.europesays.com/3378202/",
+          "source": "EUROPE SAYS",
+          "date": "2026-11-16"
         },
         {
-          "title": "Here's the inflation breakdown for October 2026 - in one chart",
-          "url": "https://www.cnbc.com/2026/11/10/october-2026-cpi-inflation-breakdown.html",
-          "source": "CNBC",
-          "date": "2026-11-10"
+          "title": "Rechenberg: Tariffs aren't driving inflation, ask the Fed",
+          "url": "https://www.europesays.com/3372420/",
+          "source": "EUROPE SAYS",
+          "date": "2026-11-13"
         },
         {
-          "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-          "url": "https://www.cnbc.com/investingclub/2026/11/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-          "source": "CNBC",
-          "date": "2026-11-10"
+          "title": "Bank of England urged to raise base rate to 5% as inflation set to miss target until 2030",
+          "url": "https://www.europesays.com/3369430/",
+          "source": "EUROPE SAYS",
+          "date": "2026-11-12"
         }
       ]
     },
@@ -88,13 +96,13 @@
       }
     },
     "ffr": {
-      "value": 3.88,
-      "date": "2026-11-27",
+      "value": 3.89,
+      "date": "2026-11-30",
       "label": "Nov 2026",
-      "display": "3.88%",
-      "reading": "Nov 2026: 3.88%, unchanged from 3.88% in Nov 2026 \u2014 its highest reading in 12 months.",
+      "display": "3.89%",
+      "reading": "Nov 2026: 3.89%, up from 3.88% in Nov 2026 \u2014 its highest reading in 12 months.",
       "change": {
-        "text": "\u2192 Steady",
+        "text": "\u2191 from 3.88%",
         "sign": "flat"
       },
       "news": [
@@ -119,13 +127,13 @@
       ]
     },
     "ten": {
-      "value": 4.94,
-      "date": "2026-11-27",
+      "value": 4.93,
+      "date": "2026-11-30",
       "label": "Nov 2026",
-      "display": "4.94%",
-      "reading": "Nov 2026: 4.94%, up from 4.85% in Nov 2026.",
+      "display": "4.93%",
+      "reading": "Nov 2026: 4.93%, down from 4.94% in Nov 2026.",
       "change": {
-        "text": "\u2191 from 4.85%",
+        "text": "\u2193 from 4.94%",
         "sign": "flat"
       }
     },
@@ -227,44 +235,44 @@
       ]
     },
     "sp500": {
-      "value": 7344.73,
-      "date": "2026-11-30",
-      "label": "Nov 2026",
-      "display": "7,345",
-      "reading": "Nov 2026: 7,345, down from 7,580 in Oct 2026.",
+      "value": 7404.2,
+      "date": "2026-12-01",
+      "label": "Dec 2026",
+      "display": "7,404",
+      "reading": "Dec 2026: 7,404, up from 7,345 in Nov 2026.",
       "change": {
-        "text": "\u2191 7.3% YTD",
+        "text": "\u2191 8.2% YTD",
         "sign": "pos"
       },
       "news": [
         {
-          "title": "The S&P 500 Will Surge 23% by the End of 2027, Deutsche Bank Predicts",
-          "url": "https://www.businessinsider.com/stock-market-outlook-sp500-target-ai-productivity-2026-11",
-          "source": "Business Insider",
-          "date": "2026-11-27"
+          "title": "S&P 500 December seasonality after November sell-off",
+          "url": "https://www.cnbc.com/2026/12/01/sp-500-december-seasonality.html",
+          "source": "CNBC",
+          "date": "2026-12-01"
         },
         {
-          "title": "Stocks Could Fall 20% As Huang Fails to Revive AI Boom, Research Firm Warns",
-          "url": "https://www.businessinsider.com/stock-market-drop-sp500-prediction-jensen-huang-ai-bubble-2026-11",
-          "source": "Business Insider",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "How major US stock indexes fared Monday 11",
-          "url": "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026/",
+          "title": "How major US stock indexes fared Tuesday 12",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-1-2026/",
           "source": "WTOP",
-          "date": "2026-11-30"
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Top 5 S&P 500 Stocks From A Dramatic November",
+          "url": "https://www.investors.com/news/sp-500-stocks-top-five-stocks-november-2026/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-01"
         }
       ]
     },
     "nasdaq": {
-      "value": 24479.21,
-      "date": "2026-11-30",
-      "label": "Nov 2026",
-      "display": "24,479",
-      "reading": "Nov 2026: 24,479, down from 25,437 in Oct 2026.",
+      "value": 24800.05,
+      "date": "2026-12-01",
+      "label": "Dec 2026",
+      "display": "24,800",
+      "reading": "Dec 2026: 24,800, up from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 5.3% YTD",
+        "text": "\u2191 6.7% YTD",
         "sign": "pos"
       },
       "news": [
@@ -275,27 +283,27 @@
           "date": "2026-11-23"
         },
         {
+          "title": "US stocks gained and the Nasdaq led the advances in a continuation of the tech rebound, while participants await some tech earnings and Huang's testimony - Newsquawk Daily Asia-Pac Market Open",
+          "url": "https://www.zerohedge.com/markets/us-stocks-gained-and-nasdaq-led-advances-continuation-tech-rebound-while-participants-await",
+          "source": "ZeroHedge",
+          "date": "2026-11-30"
+        },
+        {
           "title": "Stocks Bounced On Friday To Hit One-Year High After Turbulent Week Of Tech Drama",
           "url": "https://www.ibtimes.com/stocks-best-week-tech-shares-rebound-3810262",
           "source": "International Business Times",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Nasdaq marks best week in 7 months as tech stocks rebound",
-          "url": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/",
-          "source": "New York Post",
           "date": "2026-11-27"
         }
       ]
     },
     "dow": {
-      "value": 50823.73,
-      "date": "2026-11-30",
-      "label": "Nov 2026",
-      "display": "50,824",
-      "reading": "Nov 2026: 50,824, down from 51,770 in Oct 2026.",
+      "value": 50935.33,
+      "date": "2026-12-01",
+      "label": "Dec 2026",
+      "display": "50,935",
+      "reading": "Dec 2026: 50,935, up from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 5.7% YTD",
+        "text": "\u2191 6.0% YTD",
         "sign": "pos"
       },
       "news": [
@@ -306,16 +314,16 @@
           "date": "2026-11-27"
         },
         {
+          "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-01"
+        },
+        {
           "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
           "url": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/",
           "source": "Investor's Business Daily",
           "date": "2026-11-28"
-        },
-        {
-          "title": "Wall Street Futures Point to Sharp Losses as Technology Stocks Face Renewed Selling Pressure: Dow Jones, S&P, Nasdaq",
-          "url": "https://www.europesays.com/3400106/",
-          "source": "EUROPE SAYS",
-          "date": "2026-11-25"
         }
       ]
     }
@@ -6217,7 +6225,10 @@
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
       ],
       "values": [
         0.06,
@@ -10568,7 +10579,10 @@
         3.88,
         3.88,
         3.88,
-        3.88
+        3.88,
+        3.88,
+        3.88,
+        3.89
       ],
       "freq": "monthly"
     },
@@ -13550,7 +13564,8 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-30"
       ],
       "values": [
         2.12,
@@ -16529,7 +16544,8 @@
         4.92,
         4.91,
         4.85,
-        4.94
+        4.94,
+        4.93
       ],
       "freq": "monthly"
     },
@@ -18107,7 +18123,8 @@
         "2026-08-31",
         "2026-09-30",
         "2026-10-30",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
       "values": [
         2238.83,
@@ -18229,7 +18246,8 @@
         7686.14,
         7651.54,
         7580.07,
-        7344.73
+        7344.73,
+        7404.2
       ],
       "freq": "monthly"
     },
@@ -18377,7 +18395,8 @@
         "2026-08-31",
         "2026-09-30",
         "2026-10-30",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
       "values": [
         4635.24,
@@ -18522,7 +18541,8 @@
         26370.89,
         26861.06,
         25437.0,
-        24479.21
+        24479.21,
+        24800.05
       ],
       "freq": "monthly"
     },
@@ -18647,7 +18667,8 @@
         "2026-08-31",
         "2026-09-30",
         "2026-10-30",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
       "values": [
         19762.6,
@@ -18769,7 +18790,8 @@
         53185.9,
         50906.05,
         51770.31,
-        50823.73
+        50823.73,
+        50935.33
       ],
       "freq": "monthly"
     }
