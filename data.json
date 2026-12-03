@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:37:00Z",
+  "updated": "2026-12-03T20:54:45Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -53,12 +53,6 @@
           "url": "https://www.europesays.com/3372420/",
           "source": "EUROPE SAYS",
           "date": "2026-11-13"
-        },
-        {
-          "title": "Bank of England urged to raise base rate to 5% as inflation set to miss target until 2030",
-          "url": "https://www.europesays.com/3369430/",
-          "source": "EUROPE SAYS",
-          "date": "2026-11-12"
         }
       ]
     },
@@ -97,15 +91,21 @@
     },
     "ffr": {
       "value": 3.89,
-      "date": "2026-11-30",
-      "label": "Nov 2026",
+      "date": "2026-12-01",
+      "label": "Dec 2026",
       "display": "3.89%",
-      "reading": "Nov 2026: 3.89%, up from 3.88% in Nov 2026 \u2014 its highest reading in 12 months.",
+      "reading": "Dec 2026: 3.89%, unchanged from 3.89% in Nov 2026 \u2014 its highest reading in 12 months.",
       "change": {
-        "text": "\u2191 from 3.88%",
+        "text": "\u2192 Steady",
         "sign": "flat"
       },
       "news": [
+        {
+          "title": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027 (1)",
+          "url": "https://news.bloombergtax.com/daily-tax-report/traders-place-big-options-bet-on-fed-cuts-as-soon-as-2027-1",
+          "source": "Bloomberg Tax News",
+          "date": "2026-12-02"
+        },
         {
           "title": "Trump vows to work with Democrats to cap interest rates at 10%: Credit cards",
           "url": "https://www.bostonglobe.com/2026/11/21/business/trump-democrats-credit-cards-interest-rates-10/",
@@ -117,23 +117,17 @@
           "url": "https://www.pbs.org/newshour/politics/trump-vows-to-work-with-democrats-to-cap-credit-card-interest-rates-at-10",
           "source": "PBS News",
           "date": "2026-11-21"
-        },
-        {
-          "title": "Hearing on Fed governor seems to be nothing more than kangaroo court",
-          "url": "https://www.latimes.com/opinion/letters-to-the-editor/story/2026-11-21/federal-reserve-lisa-cook",
-          "source": "Los Angeles Times",
-          "date": "2026-11-21"
         }
       ]
     },
     "ten": {
-      "value": 4.93,
-      "date": "2026-11-30",
-      "label": "Nov 2026",
-      "display": "4.93%",
-      "reading": "Nov 2026: 4.93%, down from 4.94% in Nov 2026.",
+      "value": 5.06,
+      "date": "2026-12-01",
+      "label": "Dec 2026",
+      "display": "5.06%",
+      "reading": "Dec 2026: 5.06%, up from 4.93% in Nov 2026.",
       "change": {
-        "text": "\u2193 from 4.94%",
+        "text": "\u2191 from 4.93%",
         "sign": "flat"
       }
     },
@@ -146,7 +140,15 @@
       "change": {
         "text": "\u2191 from +60K",
         "sign": "pos"
-      }
+      },
+      "news": [
+        {
+          "title": "Private companies added 76,000 jobs in November, close to expectations",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+          "source": "CNBC",
+          "date": "2026-12-02"
+        }
+      ]
     },
     "retail": {
       "value": 0.212,
@@ -235,16 +237,22 @@
       ]
     },
     "sp500": {
-      "value": 7404.2,
-      "date": "2026-12-01",
+      "value": 7401.26,
+      "date": "2026-12-02",
       "label": "Dec 2026",
-      "display": "7,404",
-      "reading": "Dec 2026: 7,404, up from 7,345 in Nov 2026.",
+      "display": "7,401",
+      "reading": "Dec 2026: 7,401, up from 7,345 in Nov 2026.",
       "change": {
-        "text": "\u2191 8.2% YTD",
+        "text": "\u2191 8.1% YTD",
         "sign": "pos"
       },
       "news": [
+        {
+          "title": "2027 Stock Market Predictions From All of Wall Street's Top Banks",
+          "url": "https://www.businessinsider.com/2027-stock-market-predictions-wall-street-banks-2026-11",
+          "source": "Business Insider",
+          "date": "2026-12-02"
+        },
         {
           "title": "S&P 500 December seasonality after November sell-off",
           "url": "https://www.cnbc.com/2026/12/01/sp-500-december-seasonality.html",
@@ -256,23 +264,17 @@
           "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-1-2026/",
           "source": "WTOP",
           "date": "2026-12-01"
-        },
-        {
-          "title": "Top 5 S&P 500 Stocks From A Dramatic November",
-          "url": "https://www.investors.com/news/sp-500-stocks-top-five-stocks-november-2026/",
-          "source": "Investor's Business Daily",
-          "date": "2026-12-01"
         }
       ]
     },
     "nasdaq": {
-      "value": 24800.05,
-      "date": "2026-12-01",
+      "value": 24689.01,
+      "date": "2026-12-02",
       "label": "Dec 2026",
-      "display": "24,800",
-      "reading": "Dec 2026: 24,800, up from 24,479 in Nov 2026.",
+      "display": "24,689",
+      "reading": "Dec 2026: 24,689, up from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 6.7% YTD",
+        "text": "\u2191 6.2% YTD",
         "sign": "pos"
       },
       "news": [
@@ -297,13 +299,13 @@
       ]
     },
     "dow": {
-      "value": 50935.33,
-      "date": "2026-12-01",
+      "value": 51257.32,
+      "date": "2026-12-02",
       "label": "Dec 2026",
-      "display": "50,935",
-      "reading": "Dec 2026: 50,935, up from 50,824 in Nov 2026.",
+      "display": "51,257",
+      "reading": "Dec 2026: 51,257, up from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 6.0% YTD",
+        "text": "\u2191 6.6% YTD",
         "sign": "pos"
       },
       "news": [
@@ -314,16 +316,16 @@
           "date": "2026-11-27"
         },
         {
+          "title": "Dow Jones Futures Fall As Salesforce, Snowflake Lead Earnings Movers; Nvidia CEO Jensen Huang Faces Senate Hearing",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-salesforce-snowflake-earnings-movers-nvidia-ceo-jensen-huang-faces-senate-hearing/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-02"
+        },
+        {
           "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/",
           "source": "Investor's Business Daily",
           "date": "2026-12-01"
-        },
-        {
-          "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
-          "url": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/",
-          "source": "Investor's Business Daily",
-          "date": "2026-11-28"
         }
       ]
     }
@@ -6228,7 +6230,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
       "values": [
         0.06,
@@ -10582,6 +10585,7 @@
         3.88,
         3.88,
         3.88,
+        3.89,
         3.89
       ],
       "freq": "monthly"
@@ -13565,7 +13569,8 @@
         "2026-11-24",
         "2026-11-25",
         "2026-11-27",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
       "values": [
         2.12,
@@ -16545,7 +16550,8 @@
         4.91,
         4.85,
         4.94,
-        4.93
+        4.93,
+        5.06
       ],
       "freq": "monthly"
     },
@@ -18124,7 +18130,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-02"
       ],
       "values": [
         2238.83,
@@ -18247,7 +18253,7 @@
         7651.54,
         7580.07,
         7344.73,
-        7404.2
+        7401.26
       ],
       "freq": "monthly"
     },
@@ -18396,7 +18402,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-02"
       ],
       "values": [
         4635.24,
@@ -18542,7 +18548,7 @@
         26861.06,
         25437.0,
         24479.21,
-        24800.05
+        24689.01
       ],
       "freq": "monthly"
     },
@@ -18668,7 +18674,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-02"
       ],
       "values": [
         19762.6,
@@ -18791,7 +18797,7 @@
         50906.05,
         51770.31,
         50823.73,
-        50935.33
+        51257.32
       ],
       "freq": "monthly"
     }
