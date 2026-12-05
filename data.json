@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:33:21Z",
+  "updated": "2026-12-05T02:48:01Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -21,15 +21,35 @@
       ]
     },
     "unemp": {
-      "value": 4.1,
-      "date": "2026-10-01",
-      "label": "Oct 2026",
-      "display": "4.1%",
-      "reading": "Oct 2026: 4.1%, down from 4.2% in Sep 2026 \u2014 its lowest reading in 12 months.",
+      "value": 4.0,
+      "date": "2026-11-01",
+      "label": "Nov 2026",
+      "display": "4.0%",
+      "reading": "Nov 2026: 4.0%, down from 4.1% in Oct 2026 \u2014 its lowest reading in 12 months.",
       "change": {
-        "text": "\u2193 from 4.2%",
+        "text": "\u2193 from 4.1%",
         "sign": "pos"
-      }
+      },
+      "news": [
+        {
+          "title": "US economy lost 6,000 jobs in November, unemployment at 4%",
+          "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/",
+          "source": "New York Post",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "US employers shed jobs in November, surprising forecasters",
+          "url": "https://www.usatoday.com/story/money/economy/jobs-labor/2026/12/04/jobs-report-hiring-november-2026/93017351007/",
+          "source": "USA TODAY",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "US hiring stalled last month as employers unexpectedly cut 6,000 jobs",
+          "url": "https://www.sandiegouniontribune.com/2026/12/04/jobs-report-november/",
+          "source": "San Diego Union-Tribune",
+          "date": "2026-12-04"
+        }
+      ]
     },
     "cpi": {
       "value": 3.7172,
@@ -85,7 +105,7 @@
     },
     "ffr": {
       "value": 3.89,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "label": "Dec 2026",
       "display": "3.89%",
       "reading": "Dec 2026: 3.89%, unchanged from 3.89% in Dec 2026 \u2014 its highest reading in 12 months.",
@@ -95,47 +115,53 @@
       },
       "news": [
         {
+          "title": "Treasury yields move lower as investors await jobs data",
+          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+          "source": "CNBC",
+          "date": "2026-12-04"
+        },
+        {
           "title": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027 (1)",
           "url": "https://news.bloombergtax.com/daily-tax-report/traders-place-big-options-bet-on-fed-cuts-as-soon-as-2027-1",
           "source": "Bloomberg Tax News",
           "date": "2026-12-02"
         },
         {
-          "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike",
-          "url": "https://abc7.com/story/jobs-report-provide-snapshot-hiring-fed-weighs-interest-rate-hike/20113244/",
-          "source": "KABC-TV",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Trump vows to work with Democrats to cap interest rates at 10%: Credit cards",
-          "url": "https://www.bostonglobe.com/2026/11/21/business/trump-democrats-credit-cards-interest-rates-10/",
-          "source": "The Boston Globe",
-          "date": "2026-11-22"
+          "title": "Fed rate hike seen next week, with two on tap in 2027",
+          "url": "https://www.spokesman.com/stories/2026/dec/04/fed-rate-hike-seen-next-week-with-two-on-tap-in-20/",
+          "source": "Spokane Spokesman-Review",
+          "date": "2026-12-04"
         }
       ]
     },
     "ten": {
-      "value": 5.07,
-      "date": "2026-12-02",
+      "value": 5.08,
+      "date": "2026-12-03",
       "label": "Dec 2026",
-      "display": "5.07%",
-      "reading": "Dec 2026: 5.07%, up from 5.06% in Dec 2026.",
+      "display": "5.08%",
+      "reading": "Dec 2026: 5.08%, up from 5.07% in Dec 2026.",
       "change": {
-        "text": "\u2191 from 5.06%",
+        "text": "\u2191 from 5.07%",
         "sign": "flat"
       }
     },
     "nfp": {
-      "value": 165.0,
-      "date": "2026-10-01",
-      "label": "Oct 2026",
-      "display": "+165K",
-      "reading": "Oct 2026: +165K, up from +60K in Sep 2026.",
+      "value": -6.0,
+      "date": "2026-11-01",
+      "label": "Nov 2026",
+      "display": "-6K",
+      "reading": "Nov 2026: -6K, down from +144K in Oct 2026.",
       "change": {
-        "text": "\u2191 from +60K",
-        "sign": "pos"
+        "text": "\u2193 from +144K",
+        "sign": "neg"
       },
       "news": [
+        {
+          "title": "Jobs report November 2026:",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+          "source": "CNBC",
+          "date": "2026-12-04"
+        },
         {
           "title": "The big November jobs report will be released Friday. Here's what to expect",
           "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
@@ -237,13 +263,13 @@
       ]
     },
     "sp500": {
-      "value": 7401.26,
-      "date": "2026-12-02",
+      "value": 7405.98,
+      "date": "2026-12-03",
       "label": "Dec 2026",
-      "display": "7,401",
-      "reading": "Dec 2026: 7,401, up from 7,345 in Nov 2026.",
+      "display": "7,406",
+      "reading": "Dec 2026: 7,406, up from 7,345 in Nov 2026.",
       "change": {
-        "text": "\u2191 8.1% YTD",
+        "text": "\u2191 8.2% YTD",
         "sign": "pos"
       },
       "news": [
@@ -260,9 +286,9 @@
           "date": "2026-12-01"
         },
         {
-          "title": "US stocks finished mixed with the S&P 500 flat on the day after rebounding from an early dip ahead of the latest NFP report - Newsquawk Daily Asia-Pac Market Open",
-          "url": "https://www.zerohedge.com/markets/us-stocks-finished-mixed-sp-flat-day-after-rebounding-early-dip-ahead-latest-nfp-report",
-          "source": "ZeroHedge",
+          "title": "S&P 500 futures fall after OpenAI report of lackluster growth, unexpected jobs loss in November: Live updates",
+          "url": "https://www.newsbreak.com/news/5046578762816-s-p-500-futures-fall-after-openai-report-of-lackluster-growth-unexpected-jobs-loss-in-november-live-updates",
+          "source": "NewsBreak",
           "date": "2026-12-03"
         }
       ]
@@ -299,13 +325,13 @@
       ]
     },
     "dow": {
-      "value": 51156.87,
-      "date": "2026-12-03",
+      "value": 50760.79,
+      "date": "2026-12-04",
       "label": "Dec 2026",
-      "display": "51,157",
-      "reading": "Dec 2026: 51,157, up from 50,824 in Nov 2026.",
+      "display": "50,761",
+      "reading": "Dec 2026: 50,761, down from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 6.4% YTD",
+        "text": "\u2191 5.6% YTD",
         "sign": "pos"
       },
       "news": [
@@ -316,15 +342,15 @@
           "date": "2026-11-27"
         },
         {
+          "title": "Stock Market Today: Dow Jones Rsies, Nasdaq Tumbles; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-04"
+        },
+        {
           "title": "Dow Jones Futures: Stocks Resilient As Nvidia CEO Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/",
           "source": "Investor's Business Daily",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Stocks Mixed as Wall Street Weighs AI Security Risks",
-          "url": "https://www.europesays.com/3418801/",
-          "source": "EUROPE SAYS",
           "date": "2026-12-03"
         }
       ]
@@ -574,7 +600,8 @@
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         5.7,
@@ -717,7 +744,8 @@
         4.1,
         4.1,
         4.2,
-        4.1
+        4.1,
+        4.0
       ],
       "freq": "monthly"
     },
@@ -6232,7 +6260,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ],
       "values": [
         0.06,
@@ -10588,6 +10617,7 @@
         3.88,
         3.89,
         3.89,
+        3.89,
         3.89
       ],
       "freq": "monthly"
@@ -13573,7 +13603,8 @@
         "2026-11-27",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ],
       "values": [
         2.12,
@@ -16555,7 +16586,8 @@
         4.94,
         4.93,
         5.06,
-        5.07
+        5.07,
+        5.08
       ],
       "freq": "monthly"
     },
@@ -16702,7 +16734,8 @@
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         204.0,
@@ -16845,8 +16878,9 @@
         31.0,
         -10.0,
         186.0,
-        60.0,
-        165.0
+        3.0,
+        144.0,
+        -6.0
       ],
       "freq": "monthly"
     },
@@ -18134,7 +18168,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-02"
+        "2026-12-03"
       ],
       "values": [
         2238.83,
@@ -18257,7 +18291,7 @@
         7651.54,
         7580.07,
         7344.73,
-        7401.26
+        7405.98
       ],
       "freq": "monthly"
     },
@@ -18678,7 +18712,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-03"
+        "2026-12-04"
       ],
       "values": [
         19762.6,
@@ -18801,7 +18835,7 @@
         50906.05,
         51770.31,
         50823.73,
-        51156.87
+        50760.79
       ],
       "freq": "monthly"
     }
