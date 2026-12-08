@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:48:01Z",
+  "updated": "2026-12-08T07:00:50Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -32,21 +32,21 @@
       },
       "news": [
         {
-          "title": "US economy lost 6,000 jobs in November, unemployment at 4%",
-          "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/",
-          "source": "New York Post",
+          "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
+          "url": "https://buffalonews.com/news/nation-world/business/article_9d17b70d-215e-5514-bb2c-4b452b3aefb2.html",
+          "source": "Buffalo Buffalo News",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "US loses jobs in November, missing expectations ahead of Fed meeting",
+          "url": "https://www.breitbart.com/news/us-loses-jobs-in-november-missing-expectations-ahead-of-fed-meeting/",
+          "source": "Breitbart News Network",
           "date": "2026-12-04"
         },
         {
-          "title": "US employers shed jobs in November, surprising forecasters",
-          "url": "https://www.usatoday.com/story/money/economy/jobs-labor/2026/12/04/jobs-report-hiring-november-2026/93017351007/",
-          "source": "USA TODAY",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "US hiring stalled last month as employers unexpectedly cut 6,000 jobs",
-          "url": "https://www.sandiegouniontribune.com/2026/12/04/jobs-report-november/",
-          "source": "San Diego Union-Tribune",
+          "title": "WRAPUP 3-US economy unexpectedly loses jobs in November; unemployment rate falls to 4.0%",
+          "url": "https://buffalonews.com/news/nation-world/business/article_ce0b5252-00b7-50ae-90bd-ea00b2269b58.html",
+          "source": "Buffalo Buffalo News",
           "date": "2026-12-04"
         }
       ]
@@ -60,15 +60,7 @@
       "change": {
         "text": "\u2191 from +3.4%",
         "sign": "neg"
-      },
-      "news": [
-        {
-          "title": "Inflation slows, Consumer Price Index falls in October",
-          "url": "https://www.europesays.com/3378202/",
-          "source": "EUROPE SAYS",
-          "date": "2026-11-16"
-        }
-      ]
+      }
     },
     "corecpi": {
       "value": 2.5658,
@@ -105,7 +97,7 @@
     },
     "ffr": {
       "value": 3.89,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "label": "Dec 2026",
       "display": "3.89%",
       "reading": "Dec 2026: 3.89%, unchanged from 3.89% in Dec 2026 \u2014 its highest reading in 12 months.",
@@ -115,33 +107,33 @@
       },
       "news": [
         {
-          "title": "Treasury yields move lower as investors await jobs data",
-          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+          "title": "What borrowers should know",
+          "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
           "source": "CNBC",
-          "date": "2026-12-04"
+          "date": "2026-12-07"
         },
         {
-          "title": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027 (1)",
-          "url": "https://news.bloombergtax.com/daily-tax-report/traders-place-big-options-bet-on-fed-cuts-as-soon-as-2027-1",
-          "source": "Bloomberg Tax News",
-          "date": "2026-12-02"
+          "title": "Trump claims there \u2018is no real inflation,\u2019 demands Fed cut rates",
+          "url": "https://www.twincities.com/2026/12/07/fact-focus-trump-claims-there-is-no-real-inflation-demands-fed-cut-rates/",
+          "source": "St. Paul Pioneer Press",
+          "date": "2026-12-07"
         },
         {
-          "title": "Fed rate hike seen next week, with two on tap in 2027",
-          "url": "https://www.spokesman.com/stories/2026/dec/04/fed-rate-hike-seen-next-week-with-two-on-tap-in-20/",
-          "source": "Spokane Spokesman-Review",
-          "date": "2026-12-04"
+          "title": "Trump claims there \u2018is no real inflation,\u2019 demands Fed cut rates",
+          "url": "https://www.bostonherald.com/2026/12/07/fact-focus-trump-claims-there-is-no-real-inflation-demands-fed-cut-rates/",
+          "source": "The Boston Herald",
+          "date": "2026-12-07"
         }
       ]
     },
     "ten": {
-      "value": 5.08,
-      "date": "2026-12-03",
+      "value": 5.01,
+      "date": "2026-12-04",
       "label": "Dec 2026",
-      "display": "5.08%",
-      "reading": "Dec 2026: 5.08%, up from 5.07% in Dec 2026.",
+      "display": "5.01%",
+      "reading": "Dec 2026: 5.01%, down from 5.08% in Dec 2026.",
       "change": {
-        "text": "\u2191 from 5.07%",
+        "text": "\u2193 from 5.08%",
         "sign": "flat"
       }
     },
@@ -243,6 +235,12 @@
       },
       "news": [
         {
+          "title": "Consumer Sentiment Climbs To 10-Month High In December",
+          "url": "https://seekingalpha.com/article/4975032-consumer-sentiment-climbs-to-10-month-high-in-december",
+          "source": "Seeking Alpha",
+          "date": "2026-12-05"
+        },
+        {
           "title": "Consumer Sentiment Recovers Significantly In November",
           "url": "https://seekingalpha.com/article/4970793-consumer-sentiment-recovers-significantly-in-november",
           "source": "Seeking Alpha",
@@ -253,23 +251,17 @@
           "url": "https://foxbaltimore.com/news/nation-world/consumer-mood-improves-but-is-it-just-a-post-election-sugar-high-university-of-michigan-surveys-of-consumer-sentiment-november-2026-midterm-election",
           "source": "Baltimore News",
           "date": "2026-11-20"
-        },
-        {
-          "title": "Consumer mood improves, but is it just a post-election 'sugar high'?",
-          "url": "https://wjla.com/news/nation-world/consumer-mood-improves-but-is-it-just-a-post-election-sugar-high-university-of-michigan-surveys-of-consumer-sentiment-november-2026-midterm-election",
-          "source": "WJLA",
-          "date": "2026-11-20"
         }
       ]
     },
     "sp500": {
-      "value": 7405.98,
-      "date": "2026-12-03",
+      "value": 7222.54,
+      "date": "2026-12-07",
       "label": "Dec 2026",
-      "display": "7,406",
-      "reading": "Dec 2026: 7,406, up from 7,345 in Nov 2026.",
+      "display": "7,223",
+      "reading": "Dec 2026: 7,223, down from 7,345 in Nov 2026.",
       "change": {
-        "text": "\u2191 8.2% YTD",
+        "text": "\u2191 5.5% YTD",
         "sign": "pos"
       },
       "news": [
@@ -286,52 +278,52 @@
           "date": "2026-12-01"
         },
         {
-          "title": "S&P 500 futures fall after OpenAI report of lackluster growth, unexpected jobs loss in November: Live updates",
-          "url": "https://www.newsbreak.com/news/5046578762816-s-p-500-futures-fall-after-openai-report-of-lackluster-growth-unexpected-jobs-loss-in-november-live-updates",
-          "source": "NewsBreak",
-          "date": "2026-12-03"
+          "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-04"
         }
       ]
     },
     "nasdaq": {
-      "value": 24773.02,
-      "date": "2026-12-03",
+      "value": 23826.04,
+      "date": "2026-12-07",
       "label": "Dec 2026",
-      "display": "24,773",
-      "reading": "Dec 2026: 24,773, up from 24,479 in Nov 2026.",
+      "display": "23,826",
+      "reading": "Dec 2026: 23,826, down from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 6.6% YTD",
+        "text": "\u2191 2.5% YTD",
         "sign": "pos"
       },
       "news": [
         {
-          "title": "Tech stocks see monster rally after Jensen Huang returns as Nvidia CEO",
-          "url": "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html",
+          "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+          "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
           "source": "CNBC",
-          "date": "2026-11-23"
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Nasdaq Drops 586 Points as Tech Stocks Sink: Stock Market Today",
+          "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today",
+          "source": "Kiplinger",
+          "date": "2026-12-04"
         },
         {
           "title": "US stocks gained and the Nasdaq led the advances in a continuation of the tech rebound, while participants await some tech earnings and Huang's testimony - Newsquawk Daily Asia-Pac Market Open",
           "url": "https://www.zerohedge.com/markets/us-stocks-gained-and-nasdaq-led-advances-continuation-tech-rebound-while-participants-await",
           "source": "ZeroHedge",
           "date": "2026-11-30"
-        },
-        {
-          "title": "Stocks Bounced On Friday To Hit One-Year High After Turbulent Week Of Tech Drama",
-          "url": "https://www.ibtimes.com/stocks-best-week-tech-shares-rebound-3810262",
-          "source": "International Business Times",
-          "date": "2026-11-27"
         }
       ]
     },
     "dow": {
-      "value": 50760.79,
-      "date": "2026-12-04",
+      "value": 50420.61,
+      "date": "2026-12-07",
       "label": "Dec 2026",
-      "display": "50,761",
-      "reading": "Dec 2026: 50,761, down from 50,824 in Nov 2026.",
+      "display": "50,421",
+      "reading": "Dec 2026: 50,421, down from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 5.6% YTD",
+        "text": "\u2191 4.9% YTD",
         "sign": "pos"
       },
       "news": [
@@ -342,16 +334,16 @@
           "date": "2026-11-27"
         },
         {
-          "title": "Stock Market Today: Dow Jones Rsies, Nasdaq Tumbles; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage)",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/",
+          "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/",
           "source": "Investor's Business Daily",
           "date": "2026-12-04"
         },
         {
-          "title": "Dow Jones Futures: Stocks Resilient As Nvidia CEO Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/",
+          "title": "Stock Market Today: Dow Jones Rsies, Nasdaq Tumbles; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/",
           "source": "Investor's Business Daily",
-          "date": "2026-12-03"
+          "date": "2026-12-04"
         }
       ]
     }
@@ -6261,7 +6253,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
         0.06,
@@ -10618,6 +10611,7 @@
         3.89,
         3.89,
         3.89,
+        3.89,
         3.89
       ],
       "freq": "monthly"
@@ -13604,7 +13598,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
         2.12,
@@ -16587,7 +16582,8 @@
         4.93,
         5.06,
         5.07,
-        5.08
+        5.08,
+        5.01
       ],
       "freq": "monthly"
     },
@@ -18168,7 +18164,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-03"
+        "2026-12-07"
       ],
       "values": [
         2238.83,
@@ -18291,7 +18287,7 @@
         7651.54,
         7580.07,
         7344.73,
-        7405.98
+        7222.54
       ],
       "freq": "monthly"
     },
@@ -18440,7 +18436,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-03"
+        "2026-12-07"
       ],
       "values": [
         4635.24,
@@ -18586,7 +18582,7 @@
         26861.06,
         25437.0,
         24479.21,
-        24773.02
+        23826.04
       ],
       "freq": "monthly"
     },
@@ -18712,7 +18708,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-04"
+        "2026-12-07"
       ],
       "values": [
         19762.6,
@@ -18835,7 +18831,7 @@
         50906.05,
         51770.31,
         50823.73,
-        50760.79
+        50420.61
       ],
       "freq": "monthly"
     }
