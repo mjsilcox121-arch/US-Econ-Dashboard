@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:00:50Z",
+  "updated": "2026-12-09T05:21:57Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -82,7 +82,15 @@
       "change": {
         "text": "\u2191 from +3.7%",
         "sign": "neg"
-      }
+      },
+      "news": [
+        {
+          "title": "Fed expected to hike rates 25 basis points as FOMC decision looms",
+          "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
+          "source": "Fox Business",
+          "date": "2026-12-08"
+        }
+      ]
     },
     "corepce": {
       "value": 3.2611,
@@ -97,7 +105,7 @@
     },
     "ffr": {
       "value": 3.89,
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "label": "Dec 2026",
       "display": "3.89%",
       "reading": "Dec 2026: 3.89%, unchanged from 3.89% in Dec 2026 \u2014 its highest reading in 12 months.",
@@ -107,33 +115,33 @@
       },
       "news": [
         {
-          "title": "What borrowers should know",
-          "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-          "source": "CNBC",
-          "date": "2026-12-07"
+          "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+          "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+          "source": "PBS News",
+          "date": "2026-12-08"
         },
         {
-          "title": "Trump claims there \u2018is no real inflation,\u2019 demands Fed cut rates",
-          "url": "https://www.twincities.com/2026/12/07/fact-focus-trump-claims-there-is-no-real-inflation-demands-fed-cut-rates/",
-          "source": "St. Paul Pioneer Press",
-          "date": "2026-12-07"
+          "title": "Fed interest rate hike expected with inflation stubbornly persistent",
+          "url": "https://www.denverpost.com/2026/12/08/fed-interest-rates/",
+          "source": "The Denver Post",
+          "date": "2026-12-08"
         },
         {
-          "title": "Trump claims there \u2018is no real inflation,\u2019 demands Fed cut rates",
-          "url": "https://www.bostonherald.com/2026/12/07/fact-focus-trump-claims-there-is-no-real-inflation-demands-fed-cut-rates/",
-          "source": "The Boston Herald",
-          "date": "2026-12-07"
+          "title": "Fed interest rate hike expected with inflation stubbornly persistent",
+          "url": "https://www.readingeagle.com/2026/12/08/fed-interest-rates/",
+          "source": "Reading Eagle",
+          "date": "2026-12-08"
         }
       ]
     },
     "ten": {
       "value": 5.01,
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "label": "Dec 2026",
       "display": "5.01%",
-      "reading": "Dec 2026: 5.01%, down from 5.08% in Dec 2026.",
+      "reading": "Dec 2026: 5.01%, unchanged from 5.01% in Dec 2026.",
       "change": {
-        "text": "\u2193 from 5.08%",
+        "text": "\u2192 Steady",
         "sign": "flat"
       }
     },
@@ -177,21 +185,7 @@
       "change": {
         "text": "\u2193 from +0.8%",
         "sign": "neg"
-      },
-      "news": [
-        {
-          "title": "US Consumer Faces a Stress Test From Retail Sales to Walmart Earnings",
-          "url": "https://www.businessinsider.com/us-consumer-stress-test-retail-sales-walmart-target-lowes-earnings-2026-11",
-          "source": "Business Insider",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "The US consumer is about to get a stress test. Investors are watching these 4 storylines.",
-          "url": "https://www.newsbreak.com/markets-insider-562170/5012010705369-the-us-consumer-is-about-to-get-a-stress-test-investors-are-watching-these-4-storylines",
-          "source": "NewsBreak",
-          "date": "2026-11-17"
-        }
-      ]
+      }
     },
     "housing": {
       "value": 1.309,
@@ -213,14 +207,14 @@
       ]
     },
     "trade": {
-      "value": -105047.0,
-      "date": "2026-09-01",
-      "label": "Sep 2026",
-      "display": "-$105047B",
-      "reading": "Sep 2026: -$105047B, up from -$105737B in Aug 2026.",
+      "value": -120267.0,
+      "date": "2026-10-01",
+      "label": "Oct 2026",
+      "display": "-$120267B",
+      "reading": "Oct 2026: -$120267B, down from -$104535B in Sep 2026 \u2014 its lowest reading in 12 months.",
       "change": {
-        "text": "\u2191 from -$105737B",
-        "sign": "pos"
+        "text": "\u2193 from -$104535B",
+        "sign": "neg"
       }
     },
     "sent": {
@@ -269,30 +263,30 @@
           "title": "2027 Stock Market Predictions From All of Wall Street's Top Banks",
           "url": "https://www.businessinsider.com/2027-stock-market-predictions-wall-street-banks-2026-11",
           "source": "Business Insider",
-          "date": "2026-12-02"
+          "date": "2026-12-08"
         },
         {
-          "title": "S&P 500 December seasonality after November sell-off",
-          "url": "https://www.cnbc.com/2026/12/01/sp-500-december-seasonality.html",
-          "source": "CNBC",
-          "date": "2026-12-01"
+          "title": "The Santa Rally Is Coming This Year",
+          "url": "https://seekingalpha.com/article/4975759-the-santa-rally-is-coming-this-year",
+          "source": "Seeking Alpha",
+          "date": "2026-12-08"
         },
         {
-          "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/",
-          "source": "Investor's Business Daily",
-          "date": "2026-12-04"
+          "title": "2027 S&P 500 Outlook: 10,000 Unlikely, But Growth And Gridlock To Push Stocks Higher",
+          "url": "https://seekingalpha.com/article/4975593-2027-sp-500-outlook-10000-unlikely-but-growth-gridlock-push-stocks-higher",
+          "source": "Seeking Alpha",
+          "date": "2026-12-07"
         }
       ]
     },
     "nasdaq": {
-      "value": 23826.04,
-      "date": "2026-12-07",
+      "value": 24026.1,
+      "date": "2026-12-08",
       "label": "Dec 2026",
-      "display": "23,826",
-      "reading": "Dec 2026: 23,826, down from 24,479 in Nov 2026.",
+      "display": "24,026",
+      "reading": "Dec 2026: 24,026, down from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 2.5% YTD",
+        "text": "\u2191 3.4% YTD",
         "sign": "pos"
       },
       "news": [
@@ -303,27 +297,27 @@
           "date": "2026-12-04"
         },
         {
+          "title": "Stock Market: Tech, Small Caps Hit, Indexes Violate Key Levels",
+          "url": "https://www.investors.com/market-trend/the-big-picture/tech-small-caps-indexes-violate-key-levels-stock-market-ai/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-07"
+        },
+        {
           "title": "Nasdaq Drops 586 Points as Tech Stocks Sink: Stock Market Today",
           "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today",
           "source": "Kiplinger",
           "date": "2026-12-04"
-        },
-        {
-          "title": "US stocks gained and the Nasdaq led the advances in a continuation of the tech rebound, while participants await some tech earnings and Huang's testimony - Newsquawk Daily Asia-Pac Market Open",
-          "url": "https://www.zerohedge.com/markets/us-stocks-gained-and-nasdaq-led-advances-continuation-tech-rebound-while-participants-await",
-          "source": "ZeroHedge",
-          "date": "2026-11-30"
         }
       ]
     },
     "dow": {
-      "value": 50420.61,
-      "date": "2026-12-07",
+      "value": 50738.8,
+      "date": "2026-12-08",
       "label": "Dec 2026",
-      "display": "50,421",
-      "reading": "Dec 2026: 50,421, down from 50,824 in Nov 2026.",
+      "display": "50,739",
+      "reading": "Dec 2026: 50,739, down from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 4.9% YTD",
+        "text": "\u2191 5.6% YTD",
         "sign": "pos"
       },
       "news": [
@@ -6254,7 +6248,10 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
       ],
       "values": [
         0.06,
@@ -10612,6 +10609,9 @@
         3.89,
         3.89,
         3.89,
+        3.89,
+        3.89,
+        3.89,
         3.89
       ],
       "freq": "monthly"
@@ -13599,7 +13599,8 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
         2.12,
@@ -16583,6 +16584,7 @@
         5.06,
         5.07,
         5.08,
+        5.01,
         5.01
       ],
       "freq": "monthly"
@@ -17604,7 +17606,8 @@
         "2026-06-01",
         "2026-07-01",
         "2026-08-01",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-10-01"
       ],
       "values": [
         -37225.0,
@@ -17742,12 +17745,13 @@
         -52670.0,
         -52500.0,
         -53657.0,
-        -52883.0,
-        -75752.0,
-        -71182.0,
-        -92826.0,
-        -105737.0,
-        -105047.0
+        -56224.0,
+        -75817.0,
+        -71905.0,
+        -88827.0,
+        -105341.0,
+        -104535.0,
+        -120267.0
       ],
       "freq": "monthly"
     },
@@ -18436,7 +18440,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-07"
+        "2026-12-08"
       ],
       "values": [
         4635.24,
@@ -18582,7 +18586,7 @@
         26861.06,
         25437.0,
         24479.21,
-        23826.04
+        24026.1
       ],
       "freq": "monthly"
     },
@@ -18708,7 +18712,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-07"
+        "2026-12-08"
       ],
       "values": [
         19762.6,
@@ -18831,7 +18835,7 @@
         50906.05,
         51770.31,
         50823.73,
-        50420.61
+        50738.8
       ],
       "freq": "monthly"
     }
