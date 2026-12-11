@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:15:23Z",
+  "updated": "2026-12-11T10:48:31Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -52,24 +52,44 @@
       ]
     },
     "cpi": {
-      "value": 3.7172,
-      "date": "2026-09-01",
-      "label": "Sep 2026",
+      "value": 3.7325,
+      "date": "2026-11-01",
+      "label": "Nov 2026",
       "display": "+3.7%",
-      "reading": "Sep 2026: +3.7%, up from +3.4% in Aug 2026.",
+      "reading": "Nov 2026: +3.7%, up from +3.7% in Sep 2026.",
       "change": {
-        "text": "\u2191 from +3.4%",
+        "text": "\u2191 from +3.7%",
         "sign": "neg"
-      }
+      },
+      "news": [
+        {
+          "title": "Here's the inflation breakdown for November 2026 - in one chart",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+          "source": "CNBC",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "CPI inflation report November 2026:",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "source": "CNBC",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Consumer prices remain high despite dip in November reading",
+          "url": "https://www.breitbart.com/news/consumer-prices-remain-high-despite-dip-in-november-reading/",
+          "source": "Breitbart News Network",
+          "date": "2026-12-10"
+        }
+      ]
     },
     "corecpi": {
-      "value": 2.5658,
-      "date": "2026-09-01",
-      "label": "Sep 2026",
-      "display": "+2.6%",
-      "reading": "Sep 2026: +2.6%, up from +2.4% in Aug 2026.",
+      "value": 2.9268,
+      "date": "2026-11-01",
+      "label": "Nov 2026",
+      "display": "+2.9%",
+      "reading": "Nov 2026: +2.9%, up from +2.6% in Sep 2026 \u2014 its highest reading in 12 months.",
       "change": {
-        "text": "\u2191 from +2.4%",
+        "text": "\u2191 from +2.6%",
         "sign": "neg"
       }
     },
@@ -105,7 +125,7 @@
     },
     "ffr": {
       "value": 3.89,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "label": "Dec 2026",
       "display": "3.89%",
       "reading": "Dec 2026: 3.89%, unchanged from 3.89% in Dec 2026 \u2014 its highest reading in 12 months.",
@@ -115,33 +135,33 @@
       },
       "news": [
         {
-          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure",
-          "url": "https://www.shawlocal.com/news/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/",
-          "source": "Shaw Local Enewspapers",
-          "date": "2026-12-09"
+          "title": "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+          "url": "https://www.breitbart.com/news/trump-criticizes-fed-rate-hike-says-warsh-wont-challenge-board/",
+          "source": "Breitbart News Network",
+          "date": "2026-12-10"
         },
         {
-          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-          "url": "https://www.inquirer.com/business/federal-reserve-interest-rates-hike-inflation-warsh-trump-20261209.html",
-          "source": "The Philadelphia Inquirer",
-          "date": "2026-12-09"
+          "title": "U.S. mortgage rates rise amid mounting housing affordability concerns",
+          "url": "https://www.breitbart.com/news/u-s-mortgage-rates-rise-amid-mounting-housing-affordability-concerns/",
+          "source": "Breitbart News Network",
+          "date": "2026-12-10"
         },
         {
-          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure :: WRAL.com",
-          "url": "https://www.europesays.com/3432081/",
-          "source": "EUROPE SAYS",
-          "date": "2026-12-09"
+          "title": "Stocks, Nvidia fall after Fed raises interest rates",
+          "url": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
+          "source": "NBC News",
+          "date": "2026-12-10"
         }
       ]
     },
     "ten": {
-      "value": 5.01,
-      "date": "2026-12-08",
+      "value": 4.92,
+      "date": "2026-12-09",
       "label": "Dec 2026",
-      "display": "5.01%",
-      "reading": "Dec 2026: 5.01%, unchanged from 5.01% in Dec 2026.",
+      "display": "4.92%",
+      "reading": "Dec 2026: 4.92%, down from 5.01% in Dec 2026.",
       "change": {
-        "text": "\u2192 Steady",
+        "text": "\u2193 from 5.01%",
         "sign": "flat"
       }
     },
@@ -241,44 +261,44 @@
       ]
     },
     "sp500": {
-      "value": 7257.08,
-      "date": "2026-12-08",
+      "value": 7258.07,
+      "date": "2026-12-09",
       "label": "Dec 2026",
-      "display": "7,257",
-      "reading": "Dec 2026: 7,257, down from 7,345 in Nov 2026.",
+      "display": "7,258",
+      "reading": "Dec 2026: 7,258, down from 7,345 in Nov 2026.",
       "change": {
         "text": "\u2191 6.0% YTD",
         "sign": "pos"
       },
       "news": [
         {
-          "title": "2027 Stock Market Predictions From All of Wall Street's Top Banks",
-          "url": "https://www.businessinsider.com/2027-stock-market-predictions-wall-street-banks-2026-11",
-          "source": "Business Insider",
-          "date": "2026-12-08"
+          "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+          "url": "https://www.latimes.com/business/story/2026-12-10/s-p-500-sinks-2-9-dow-drops-1-500-in-wipeout-on-wall-street-as-inflation-stays-high",
+          "source": "Los Angeles Times",
+          "date": "2026-12-10"
         },
         {
-          "title": "2027 S&P 500 Outlook: The Year Investors Prioritize Income",
-          "url": "https://seekingalpha.com/article/4975535-2027-sp500-outlook-year-investors-prioritize-income",
-          "source": "Seeking Alpha",
-          "date": "2026-12-09"
+          "title": "Stocks sink on inflation fears and sign of AI slowdown",
+          "url": "https://www.bostonglobe.com/2026/12/10/business/stock-market-sp-drop-ai-inflation/",
+          "source": "The Boston Globe",
+          "date": "2026-12-10"
         },
         {
-          "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
-          "url": "https://www.adn.com/business-economy/2026/12/08/wall-street-gains-ground-following-2-day-sell-off/",
-          "source": "Anchorage Daily News",
-          "date": "2026-12-08"
+          "title": "How major US stock indexes fared Thursday 12",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-10-2026/",
+          "source": "WTOP",
+          "date": "2026-12-10"
         }
       ]
     },
     "nasdaq": {
-      "value": 24063.38,
-      "date": "2026-12-09",
+      "value": 23334.34,
+      "date": "2026-12-10",
       "label": "Dec 2026",
-      "display": "24,063",
-      "reading": "Dec 2026: 24,063, down from 24,479 in Nov 2026.",
+      "display": "23,334",
+      "reading": "Dec 2026: 23,334, down from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 3.5% YTD",
+        "text": "\u2191 0.4% YTD",
         "sign": "pos"
       },
       "news": [
@@ -289,30 +309,36 @@
           "date": "2026-12-04"
         },
         {
+          "title": "Stocks slide as rate hike reality collides with AI worries",
+          "url": "https://abc17news.com/money/cnn-business-consumer/2026/12/10/stocks-slide-as-rate-hike-reality-collides-with-ai-worries/",
+          "source": "ABC17News.com",
+          "date": "2026-12-10"
+        },
+        {
           "title": "Stock Market: Tech, Small Caps Hit, Indexes Violate Key Levels",
           "url": "https://www.investors.com/market-trend/the-big-picture/tech-small-caps-indexes-violate-key-levels-stock-market-ai/",
           "source": "Investor's Business Daily",
           "date": "2026-12-07"
-        },
-        {
-          "title": "Nasdaq Drops 586 Points as Tech Stocks Sink: Stock Market Today",
-          "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today",
-          "source": "Kiplinger",
-          "date": "2026-12-04"
         }
       ]
     },
     "dow": {
-      "value": 50735.17,
-      "date": "2026-12-09",
+      "value": 49148.59,
+      "date": "2026-12-10",
       "label": "Dec 2026",
-      "display": "50,735",
-      "reading": "Dec 2026: 50,735, down from 50,824 in Nov 2026.",
+      "display": "49,149",
+      "reading": "Dec 2026: 49,149, down from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 5.6% YTD",
+        "text": "\u2191 2.3% YTD",
         "sign": "pos"
       },
       "news": [
+        {
+          "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-09"
+        },
         {
           "title": "6 Dow Jones Stocks Quietly Turn October Breakouts Into Solid Gains",
           "url": "https://www.investors.com/news/dow-jones-stocks-turn-breakouts-into-stellar-gains/",
@@ -323,12 +349,6 @@
           "title": "How major US stock indexes fared Tuesday 12",
           "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-8-2026/",
           "source": "WTOP",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/",
-          "source": "Investor's Business Daily",
           "date": "2026-12-08"
         }
       ]
@@ -868,7 +888,8 @@
         "2026-06-01",
         "2026-07-01",
         "2026-08-01",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-11-01"
       ],
       "values": [
         -0.2299,
@@ -1010,7 +1031,8 @@
         3.4635,
         3.3039,
         3.353,
-        3.7172
+        3.7172,
+        3.7325
       ],
       "freq": "monthly"
     },
@@ -1155,7 +1177,8 @@
         "2026-06-01",
         "2026-07-01",
         "2026-08-01",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-11-01"
       ],
       "values": [
         1.6316,
@@ -1297,7 +1320,8 @@
         2.5658,
         2.4665,
         2.4462,
-        2.5658
+        2.5658,
+        2.9268
       ],
       "freq": "monthly"
     },
@@ -6244,7 +6268,8 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "values": [
         0.06,
@@ -10606,6 +10631,7 @@
         3.89,
         3.89,
         3.89,
+        3.89,
         3.89
       ],
       "freq": "monthly"
@@ -13595,7 +13621,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "values": [
         2.12,
@@ -16581,7 +16608,8 @@
         5.08,
         5.01,
         5.01,
-        5.01
+        5.01,
+        4.92
       ],
       "freq": "monthly"
     },
@@ -18164,7 +18192,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-08"
+        "2026-12-09"
       ],
       "values": [
         2238.83,
@@ -18287,7 +18315,7 @@
         7651.54,
         7580.07,
         7344.73,
-        7257.08
+        7258.07
       ],
       "freq": "monthly"
     },
@@ -18436,7 +18464,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-09"
+        "2026-12-10"
       ],
       "values": [
         4635.24,
@@ -18582,7 +18610,7 @@
         26861.06,
         25437.0,
         24479.21,
-        24063.38
+        23334.34
       ],
       "freq": "monthly"
     },
@@ -18708,7 +18736,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-09"
+        "2026-12-10"
       ],
       "values": [
         19762.6,
@@ -18831,7 +18859,7 @@
         50906.05,
         51770.31,
         50823.73,
-        50735.17
+        49148.59
       ],
       "freq": "monthly"
     }
