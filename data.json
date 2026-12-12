@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:48:31Z",
+  "updated": "2026-12-12T10:54:12Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -69,16 +69,16 @@
           "date": "2026-12-10"
         },
         {
-          "title": "CPI inflation report November 2026:",
-          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-          "source": "CNBC",
-          "date": "2026-12-10"
+          "title": "US consumer prices fall as cheaper gas masks ongoing pressures",
+          "url": "https://www.courant.com/2026/12/11/us-consumer-prices-fall-as-cheaper-gas-masks-ongoing-pressures/",
+          "source": "Hartford Courant",
+          "date": "2026-12-11"
         },
         {
-          "title": "Consumer prices remain high despite dip in November reading",
-          "url": "https://www.breitbart.com/news/consumer-prices-remain-high-despite-dip-in-november-reading/",
-          "source": "Breitbart News Network",
-          "date": "2026-12-10"
+          "title": "Inflation in metro Denver continues to outpace U.S. rate in November",
+          "url": "https://www.denverpost.com/2026/12/11/consumer-inflation-denver-peak/",
+          "source": "The Denver Post",
+          "date": "2026-12-11"
         }
       ]
     },
@@ -124,44 +124,44 @@
       }
     },
     "ffr": {
-      "value": 3.89,
-      "date": "2026-12-09",
+      "value": 4.14,
+      "date": "2026-12-10",
       "label": "Dec 2026",
-      "display": "3.89%",
-      "reading": "Dec 2026: 3.89%, unchanged from 3.89% in Dec 2026 \u2014 its highest reading in 12 months.",
+      "display": "4.14%",
+      "reading": "Dec 2026: 4.14%, up from 3.89% in Dec 2026 \u2014 its highest reading in 12 months.",
       "change": {
-        "text": "\u2192 Steady",
+        "text": "\u2191 from 3.89%",
         "sign": "flat"
       },
       "news": [
         {
-          "title": "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-          "url": "https://www.breitbart.com/news/trump-criticizes-fed-rate-hike-says-warsh-wont-challenge-board/",
-          "source": "Breitbart News Network",
-          "date": "2026-12-10"
+          "title": "Inflation worsening in \u2018disturbing\u2019 ways",
+          "url": "https://www.chicagotribune.com/2026/12/11/austan-goolsbee-inflation-federal-reserve/",
+          "source": "Chicago Tribune",
+          "date": "2026-12-11"
         },
         {
-          "title": "U.S. mortgage rates rise amid mounting housing affordability concerns",
-          "url": "https://www.breitbart.com/news/u-s-mortgage-rates-rise-amid-mounting-housing-affordability-concerns/",
-          "source": "Breitbart News Network",
-          "date": "2026-12-10"
+          "title": "Fed rate hike will hit those with credit card debt hardest",
+          "url": "https://abc7.com/story/fed-rate-hike-will-hit-credit-card-debt-hardest/20146724/",
+          "source": "KABC-TV",
+          "date": "2026-12-11"
         },
         {
-          "title": "Stocks, Nvidia fall after Fed raises interest rates",
-          "url": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
-          "source": "NBC News",
+          "title": "S&P 500 tumbles nearly 3% and the Dow drops 1,500 points in a wipeout on Wall Street",
+          "url": "https://www.adn.com/business-economy/2026/12/10/dow-drops-nearly-1000-points-following-latest-reminder-that-inflation-remains-too-high/",
+          "source": "Anchorage Daily News",
           "date": "2026-12-10"
         }
       ]
     },
     "ten": {
-      "value": 4.92,
-      "date": "2026-12-09",
+      "value": 4.93,
+      "date": "2026-12-10",
       "label": "Dec 2026",
-      "display": "4.92%",
-      "reading": "Dec 2026: 4.92%, down from 5.01% in Dec 2026.",
+      "display": "4.93%",
+      "reading": "Dec 2026: 4.93%, up from 4.92% in Dec 2026.",
       "change": {
-        "text": "\u2193 from 5.01%",
+        "text": "\u2191 from 4.92%",
         "sign": "flat"
       }
     },
@@ -245,60 +245,48 @@
           "url": "https://seekingalpha.com/article/4975032-consumer-sentiment-climbs-to-10-month-high-in-december",
           "source": "Seeking Alpha",
           "date": "2026-12-05"
-        },
-        {
-          "title": "Consumer Sentiment Recovers Significantly In November",
-          "url": "https://seekingalpha.com/article/4970793-consumer-sentiment-recovers-significantly-in-november",
-          "source": "Seeking Alpha",
-          "date": "2026-11-21"
-        },
-        {
-          "title": "Consumer mood improves, but is it just a post-election 'sugar high'?",
-          "url": "https://foxbaltimore.com/news/nation-world/consumer-mood-improves-but-is-it-just-a-post-election-sugar-high-university-of-michigan-surveys-of-consumer-sentiment-november-2026-midterm-election",
-          "source": "Baltimore News",
-          "date": "2026-11-20"
         }
       ]
     },
     "sp500": {
-      "value": 7258.07,
-      "date": "2026-12-09",
+      "value": 7066.17,
+      "date": "2026-12-11",
       "label": "Dec 2026",
-      "display": "7,258",
-      "reading": "Dec 2026: 7,258, down from 7,345 in Nov 2026.",
+      "display": "7,066",
+      "reading": "Dec 2026: 7,066, down from 7,345 in Nov 2026.",
       "change": {
-        "text": "\u2191 6.0% YTD",
+        "text": "\u2191 3.2% YTD",
         "sign": "pos"
       },
       "news": [
         {
-          "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-          "url": "https://www.latimes.com/business/story/2026-12-10/s-p-500-sinks-2-9-dow-drops-1-500-in-wipeout-on-wall-street-as-inflation-stays-high",
-          "source": "Los Angeles Times",
-          "date": "2026-12-10"
+          "title": "Post-quantum tailwinds, valuation risk",
+          "url": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
+          "source": "CNBC",
+          "date": "2026-12-11"
         },
         {
-          "title": "Stocks sink on inflation fears and sign of AI slowdown",
-          "url": "https://www.bostonglobe.com/2026/12/10/business/stock-market-sp-drop-ai-inflation/",
-          "source": "The Boston Globe",
-          "date": "2026-12-10"
+          "title": "What weak market breadth means",
+          "url": "https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html",
+          "source": "CNBC",
+          "date": "2026-12-11"
         },
         {
-          "title": "How major US stock indexes fared Thursday 12",
-          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-10-2026/",
-          "source": "WTOP",
-          "date": "2026-12-10"
+          "title": "S&P 500 registers weekly losses as inflation fears weigh on stocks",
+          "url": "https://seekingalpha.com/news/4681857-s-and-p-500-registers-weekly-losses-as-inflation-fears-weigh-on-stocks",
+          "source": "Seeking Alpha",
+          "date": "2026-12-11"
         }
       ]
     },
     "nasdaq": {
-      "value": 23334.34,
-      "date": "2026-12-10",
+      "value": 23587.96,
+      "date": "2026-12-11",
       "label": "Dec 2026",
-      "display": "23,334",
-      "reading": "Dec 2026: 23,334, down from 24,479 in Nov 2026.",
+      "display": "23,588",
+      "reading": "Dec 2026: 23,588, down from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 0.4% YTD",
+        "text": "\u2191 1.5% YTD",
         "sign": "pos"
       },
       "news": [
@@ -323,33 +311,33 @@
       ]
     },
     "dow": {
-      "value": 49148.59,
-      "date": "2026-12-10",
+      "value": 48993.88,
+      "date": "2026-12-11",
       "label": "Dec 2026",
-      "display": "49,149",
-      "reading": "Dec 2026: 49,149, down from 50,824 in Nov 2026.",
+      "display": "48,994",
+      "reading": "Dec 2026: 48,994, down from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 2.3% YTD",
+        "text": "\u2191 1.9% YTD",
         "sign": "pos"
       },
       "news": [
+        {
+          "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Stocks Tumble as AI Funding Wall and Sticky Inflation Rattle Wall Street",
+          "url": "https://www.naturalnews.com/2026-12-11-ai-funding-wall-inflation-rattle-wall-street.html",
+          "source": "Natural News",
+          "date": "2026-12-11"
+        },
         {
           "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/",
           "source": "Investor's Business Daily",
           "date": "2026-12-09"
-        },
-        {
-          "title": "6 Dow Jones Stocks Quietly Turn October Breakouts Into Solid Gains",
-          "url": "https://www.investors.com/news/dow-jones-stocks-turn-breakouts-into-stellar-gains/",
-          "source": "Investor's Business Daily",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "How major US stock indexes fared Tuesday 12",
-          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-8-2026/",
-          "source": "WTOP",
-          "date": "2026-12-08"
         }
       ]
     }
@@ -6269,7 +6257,8 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
         0.06,
@@ -10632,7 +10621,8 @@
         3.89,
         3.89,
         3.89,
-        3.89
+        3.89,
+        4.14
       ],
       "freq": "monthly"
     },
@@ -13622,7 +13612,8 @@
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
         2.12,
@@ -16609,7 +16600,8 @@
         5.01,
         5.01,
         5.01,
-        4.92
+        4.92,
+        4.93
       ],
       "freq": "monthly"
     },
@@ -18192,7 +18184,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-09"
+        "2026-12-11"
       ],
       "values": [
         2238.83,
@@ -18315,7 +18307,7 @@
         7651.54,
         7580.07,
         7344.73,
-        7258.07
+        7066.17
       ],
       "freq": "monthly"
     },
@@ -18464,7 +18456,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-10"
+        "2026-12-11"
       ],
       "values": [
         4635.24,
@@ -18610,7 +18602,7 @@
         26861.06,
         25437.0,
         24479.21,
-        23334.34
+        23587.96
       ],
       "freq": "monthly"
     },
@@ -18736,7 +18728,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-10"
+        "2026-12-11"
       ],
       "values": [
         19762.6,
@@ -18859,7 +18851,7 @@
         50906.05,
         51770.31,
         50823.73,
-        49148.59
+        48993.88
       ],
       "freq": "monthly"
     }
