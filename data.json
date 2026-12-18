@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:43:57Z",
+  "updated": "2026-12-18T00:17:33Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -127,11 +127,19 @@
       "change": {
         "text": "\u2191 from +3.1%",
         "sign": "neg"
-      }
+      },
+      "news": [
+        {
+          "title": "\"200 Years Away\": AI Just Stunned The Math World... And Goldman's Privorotsky Says Power Plants Could Be Next, Buy Bonds!",
+          "url": "https://www.zerohedge.com/markets/200-years-away-ai-just-stunned-math-world-and-goldmans-privorotsky-says-power-plants-could",
+          "source": "ZeroHedge",
+          "date": "2026-12-16"
+        }
+      ]
     },
     "ffr": {
       "value": 4.14,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "label": "Dec 2026",
       "display": "4.14%",
       "reading": "Dec 2026: 4.14%, unchanged from 4.14% in Dec 2026 \u2014 its highest reading in 12 months.",
@@ -140,6 +148,12 @@
         "sign": "flat"
       },
       "news": [
+        {
+          "title": "Hike Bets Weigh on Digital Assets \u2013 NaturalNews.com",
+          "url": "https://www.naturalnews.com/2026-12-17-crypto-falls-rate-hike-bets-digital-assets.html",
+          "source": "Natural News",
+          "date": "2026-12-17"
+        },
         {
           "title": "Gold Falls on Dollar Rally as Investors Weigh Fed Outlook",
           "url": "https://www.spokesman.com/stories/2026/dec/16/gold-falls-on-dollar-rally-as-investors-weigh-fed-/",
@@ -151,23 +165,17 @@
           "url": "https://www.syracuse.com/business/2026/12/producer-prices-dropped-01-last-month-on-plunging-energy-prices-but-inflation-remains-high.html",
           "source": "syracuse.com",
           "date": "2026-12-15"
-        },
-        {
-          "title": "Fed\u2019s Musalem Sees \u2018A Few More\u2019 Rate Hikes Coming to Tame Inflation",
-          "url": "https://www.breitbart.com/economy/2026/12/14/feds-musalem-sees-a-few-more-rate-hikes-coming-to-tame-inflation/",
-          "source": "Breitbart News Network",
-          "date": "2026-12-14"
         }
       ]
     },
     "ten": {
-      "value": 4.84,
-      "date": "2026-12-15",
+      "value": 4.9,
+      "date": "2026-12-16",
       "label": "Dec 2026",
-      "display": "4.84%",
-      "reading": "Dec 2026: 4.84%, down from 4.86% in Dec 2026 \u2014 its lowest reading in 12 months.",
+      "display": "4.90%",
+      "reading": "Dec 2026: 4.90%, up from 4.84% in Dec 2026.",
       "change": {
-        "text": "\u2193 from 4.86%",
+        "text": "\u2191 from 4.84%",
         "sign": "flat"
       }
     },
@@ -211,17 +219,25 @@
       "change": {
         "text": "\u2193 from +0.3%",
         "sign": "neg"
-      }
+      },
+      "news": [
+        {
+          "title": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
+          "url": "https://www.spokesman.com/stories/2026/dec/16/lower-gasoline-prices-curb-us-retail-sales-but-con/",
+          "source": "Spokane Spokesman-Review",
+          "date": "2026-12-16"
+        }
+      ]
     },
     "housing": {
-      "value": 1.309,
-      "date": "2026-10-01",
-      "label": "Oct 2026",
-      "display": "1.309M",
-      "reading": "Oct 2026: 1.309M, up from 1.191M in Sep 2026.",
+      "value": 1.191,
+      "date": "2026-11-01",
+      "label": "Nov 2026",
+      "display": "1.191M",
+      "reading": "Nov 2026: 1.191M, down from 1.282M in Oct 2026.",
       "change": {
-        "text": "\u2191 from 1.191M",
-        "sign": "pos"
+        "text": "\u2193 from 1.282M",
+        "sign": "neg"
       }
     },
     "trade": {
@@ -272,28 +288,28 @@
           "date": "2026-12-15"
         },
         {
-          "title": "Cybersecurity Stocks on Track for a Record Year on AI Hacking Fears",
-          "url": "https://www.businessinsider.com/cybersecurity-stocks-record-gains-ai-hacks-encryption-crwd-panw-2026-12",
-          "source": "Business Insider",
-          "date": "2026-12-14"
+          "title": "2027 Market Outlook: Technology Will Lead, But Selectivity Will Be Key",
+          "url": "https://seekingalpha.com/article/4978585-2027-market-outlook-technology-will-lead-but-selectivity-will-be-key",
+          "source": "Seeking Alpha",
+          "date": "2026-12-17"
         },
         {
-          "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
-          "url": "https://www.inquirer.com/business/stock-markets-ai-earnings-oil-20261215.html",
-          "source": "The Philadelphia Inquirer",
-          "date": "2026-12-15"
+          "title": "Goldman Sachs says the AI boom may have flattered record profits as the Fed keeps hiking",
+          "url": "https://fortune.com/2026/12/17/goldman-sachs-growing-pains-pain-growing-ai-earnings-bubble-fed/",
+          "source": "Fortune",
+          "date": "2026-12-17"
         }
       ]
     },
     "nasdaq": {
-      "value": 23106.43,
-      "date": "2026-12-15",
+      "value": 23448.5,
+      "date": "2026-12-16",
       "label": "Dec 2026",
-      "display": "23,106",
-      "reading": "Dec 2026: 23,106, down from 24,479 in Nov 2026.",
+      "display": "23,448",
+      "reading": "Dec 2026: 23,448, down from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2193 0.6% YTD",
-        "sign": "neg"
+        "text": "\u2191 0.9% YTD",
+        "sign": "pos"
       },
       "news": [
         {
@@ -317,16 +333,22 @@
       ]
     },
     "dow": {
-      "value": 47943.0,
+      "value": 48973.79,
       "date": "2026-12-17",
       "label": "Dec 2026",
-      "display": "47,943",
-      "reading": "Dec 2026: 47,943, down from 50,824 in Nov 2026.",
+      "display": "48,974",
+      "reading": "Dec 2026: 48,974, down from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2193 0.3% YTD",
-        "sign": "neg"
+        "text": "\u2191 1.9% YTD",
+        "sign": "pos"
       },
       "news": [
+        {
+          "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-16"
+        },
         {
           "title": "Dow plunges nearly 800 points, erasing gains for 2026",
           "url": "https://www.breitbart.com/news/dow-plunges-nearly-800-points-erasing-gains-for-2026/",
@@ -337,12 +359,6 @@
           "title": "5 Dow Jones Stocks Flash A Warning Sign As Nvidia Hits New Low",
           "url": "https://www.investors.com/news/5-dow-jones-stocks-flash-warning-as-nvidia-hits-new-low/",
           "source": "Investor's Business Daily",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
-          "url": "https://www.inquirer.com/business/stock-markets-ai-earnings-oil-20261215.html",
-          "source": "The Philadelphia Inquirer",
           "date": "2026-12-15"
         }
       ]
@@ -6269,7 +6285,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         0.06,
@@ -10638,6 +10655,7 @@
         4.14,
         4.14,
         4.14,
+        4.14,
         4.14
       ],
       "freq": "monthly"
@@ -13632,7 +13650,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         2.12,
@@ -16623,7 +16642,8 @@
         4.93,
         4.88,
         4.86,
-        4.84
+        4.84,
+        4.9
       ],
       "freq": "monthly"
     },
@@ -17356,7 +17376,8 @@
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         1.085,
@@ -17499,8 +17520,9 @@
         1.439,
         1.369,
         1.28,
-        1.191,
-        1.309
+        1.197,
+        1.282,
+        1.191
       ],
       "freq": "monthly"
     },
@@ -18480,7 +18502,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-15"
+        "2026-12-16"
       ],
       "values": [
         4635.24,
@@ -18626,7 +18648,7 @@
         26861.06,
         25437.0,
         24479.21,
-        23106.43
+        23448.5
       ],
       "freq": "monthly"
     },
@@ -18875,7 +18897,7 @@
         50906.05,
         51770.31,
         50823.73,
-        47943.0
+        48973.79
       ],
       "freq": "monthly"
     }
