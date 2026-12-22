@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:09:52Z",
+  "updated": "2026-12-22T02:34:44Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -69,16 +69,16 @@
           "date": "2026-12-10"
         },
         {
+          "title": "CPI inflation report November 2026:",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "source": "CNBC",
+          "date": "2026-12-10"
+        },
+        {
           "title": "Christmas inflation 2026: Gifts up 4.3%, holiday travel up 21%",
           "url": "https://abc17news.com/stacker-business-economy/2026/12/15/christmas-inflation-2026-gifts-up-4-3-holiday-travel-up-21/",
           "source": "ABC17News.com",
           "date": "2026-12-15"
-        },
-        {
-          "title": "US consumer prices fall as cheaper gas masks ongoing pressures",
-          "url": "https://www.courant.com/2026/12/11/us-consumer-prices-fall-as-cheaper-gas-masks-ongoing-pressures/",
-          "source": "Hartford Courant",
-          "date": "2026-12-11"
         }
       ]
     },
@@ -139,7 +139,7 @@
     },
     "ffr": {
       "value": 4.14,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "label": "Dec 2026",
       "display": "4.14%",
       "reading": "Dec 2026: 4.14%, unchanged from 4.14% in Dec 2026 \u2014 its highest reading in 12 months.",
@@ -155,27 +155,27 @@
           "date": "2026-12-17"
         },
         {
+          "title": "Gold Prices Fall for Second Consecutive Week as Federal Reserve Signals Further Rate Increases",
+          "url": "https://www.naturalnews.com/2026-12-21-gold-fall-second-week-federal-reserve-rate-increases.html",
+          "source": "Natural News",
+          "date": "2026-12-21"
+        },
+        {
           "title": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: 'Disappointed'",
           "url": "https://nypost.com/2026/12/17/business/trump-takes-swipe-at-fed-chief-kevin-warsh-for-first-time-for-not-cutting-rates-disappointed/",
           "source": "New York Post",
           "date": "2026-12-18"
-        },
-        {
-          "title": "Hike Bets Weigh on Digital Assets \u2013 NaturalNews.com",
-          "url": "https://www.naturalnews.com/2026-12-17-crypto-falls-rate-hike-bets-digital-assets.html",
-          "source": "Natural News",
-          "date": "2026-12-17"
         }
       ]
     },
     "ten": {
-      "value": 4.99,
-      "date": "2026-12-17",
+      "value": 4.98,
+      "date": "2026-12-18",
       "label": "Dec 2026",
-      "display": "4.99%",
-      "reading": "Dec 2026: 4.99%, up from 4.90% in Dec 2026.",
+      "display": "4.98%",
+      "reading": "Dec 2026: 4.98%, down from 4.99% in Dec 2026.",
       "change": {
-        "text": "\u2191 from 4.90%",
+        "text": "\u2193 from 4.99%",
         "sign": "flat"
       }
     },
@@ -279,44 +279,44 @@
       ]
     },
     "sp500": {
-      "value": 7196.6,
-      "date": "2026-12-17",
+      "value": 7301.33,
+      "date": "2026-12-18",
       "label": "Dec 2026",
-      "display": "7,197",
-      "reading": "Dec 2026: 7,197, down from 7,345 in Nov 2026.",
+      "display": "7,301",
+      "reading": "Dec 2026: 7,301, down from 7,345 in Nov 2026.",
       "change": {
-        "text": "\u2191 5.1% YTD",
+        "text": "\u2191 6.7% YTD",
         "sign": "pos"
       },
       "news": [
         {
-          "title": "Motley Fool: Finding great companies",
-          "url": "https://www.spokesman.com/stories/2026/dec/17/motley-fool-finding-great-companies/",
-          "source": "Spokane Spokesman-Review",
-          "date": "2026-12-18"
+          "title": "In stocks, average is the new fantastic: S&P 500 futures rise thanks to buyers of the dip",
+          "url": "https://fortune.com/2026/12/21/stocks-average-new-fantastic-sp-500-futures-rise-buy-the-dip/",
+          "source": "Fortune",
+          "date": "2026-12-21"
         },
         {
-          "title": "How major US stock indexes fared Thursday 12",
-          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-17-2026/",
-          "source": "WTOP",
-          "date": "2026-12-17"
+          "title": "This December Rally Has One Major Problem",
+          "url": "https://seekingalpha.com/article/4979285-this-december-rally-has-one-major-problem",
+          "source": "Seeking Alpha",
+          "date": "2026-12-20"
         },
         {
-          "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
-          "url": "https://wtop.com/world/2026/12/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/",
-          "source": "WTOP",
-          "date": "2026-12-17"
+          "title": "The 1-Minute Market Report, December 19, 2026",
+          "url": "https://seekingalpha.com/article/4979199-the-1-minute-market-report-december-19-2026",
+          "source": "Seeking Alpha",
+          "date": "2026-12-19"
         }
       ]
     },
     "nasdaq": {
-      "value": 24420.18,
-      "date": "2026-12-17",
+      "value": 24888.18,
+      "date": "2026-12-18",
       "label": "Dec 2026",
-      "display": "24,420",
-      "reading": "Dec 2026: 24,420, down from 24,479 in Nov 2026.",
+      "display": "24,888",
+      "reading": "Dec 2026: 24,888, up from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 5.1% YTD",
+        "text": "\u2191 7.1% YTD",
         "sign": "pos"
       },
       "news": [
@@ -341,16 +341,22 @@
       ]
     },
     "dow": {
-      "value": 49574.63,
-      "date": "2026-12-18",
+      "value": 49799.83,
+      "date": "2026-12-21",
       "label": "Dec 2026",
-      "display": "49,575",
-      "reading": "Dec 2026: 49,575, down from 50,824 in Nov 2026.",
+      "display": "49,800",
+      "reading": "Dec 2026: 49,800, down from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 3.1% YTD",
+        "text": "\u2191 3.6% YTD",
         "sign": "pos"
       },
       "news": [
+        {
+          "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-18"
+        },
         {
           "title": "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today",
           "url": "https://www.kiplinger.com/investing/stocks/dow-gains-1-057-points-as-nvidia-stock-soars-stock-market-today",
@@ -361,12 +367,6 @@
           "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/",
           "source": "Investor's Business Daily",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Dow plunges nearly 800 points, erasing gains for 2026",
-          "url": "https://www.breitbart.com/news/dow-plunges-nearly-800-points-erasing-gains-for-2026/",
-          "source": "Breitbart News Network",
           "date": "2026-12-16"
         }
       ]
@@ -6295,7 +6295,8 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "values": [
         0.06,
@@ -10666,6 +10667,7 @@
         4.14,
         4.14,
         4.14,
+        4.14,
         4.14
       ],
       "freq": "monthly"
@@ -13662,7 +13664,8 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "values": [
         2.12,
@@ -16655,7 +16658,8 @@
         4.86,
         4.84,
         4.9,
-        4.99
+        4.99,
+        4.98
       ],
       "freq": "monthly"
     },
@@ -18244,7 +18248,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-17"
+        "2026-12-18"
       ],
       "values": [
         2238.83,
@@ -18367,7 +18371,7 @@
         7651.54,
         7580.07,
         7344.73,
-        7196.6
+        7301.33
       ],
       "freq": "monthly"
     },
@@ -18516,7 +18520,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-17"
+        "2026-12-18"
       ],
       "values": [
         4635.24,
@@ -18662,7 +18666,7 @@
         26861.06,
         25437.0,
         24479.21,
-        24420.18
+        24888.18
       ],
       "freq": "monthly"
     },
@@ -18788,7 +18792,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-18"
+        "2026-12-21"
       ],
       "values": [
         19762.6,
@@ -18911,7 +18915,7 @@
         50906.05,
         51770.31,
         50823.73,
-        49574.63
+        49799.83
       ],
       "freq": "monthly"
     }
