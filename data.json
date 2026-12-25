@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:13:49Z",
+  "updated": "2026-12-25T01:07:58Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -97,22 +97,22 @@
       },
       "news": [
         {
-          "title": "Treasury yields are little changed ahead of PCE inflation data",
-          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-          "source": "CNBC",
+          "title": "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.",
+          "url": "https://www.ibtimes.com/fed-rate-hike-odds-rise-after-hotter-inflation-3811263",
+          "source": "International Business Times",
           "date": "2026-12-23"
         },
         {
-          "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans\u2019 buying power",
-          "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power",
-          "source": "Fox Business",
-          "date": "2026-12-13"
+          "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+          "url": "https://www.spokesman.com/stories/2026/dec/23/treasuries-steady-as-pce-inflation-affirms-outlook/",
+          "source": "Spokane Spokesman-Review",
+          "date": "2026-12-23"
         },
         {
-          "title": "Fed expected to hike rates 25 basis points as FOMC decision looms",
-          "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
+          "title": "Fed's favored inflation gauge remained elevated in November",
+          "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report",
           "source": "Fox Business",
-          "date": "2026-12-08"
+          "date": "2026-12-23"
         }
       ]
     },
@@ -128,16 +128,22 @@
       },
       "news": [
         {
-          "title": "Key Events This Holiday-Shortened Week: Core PCE, GDP And Durable Goods",
-          "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods",
-          "source": "ZeroHedge",
-          "date": "2026-12-21"
+          "title": "November PCE: The Fed Is Walking Into A Trap",
+          "url": "https://seekingalpha.com/article/4980040-november-pce-the-fed-is-walking-into-a-trap",
+          "source": "Seeking Alpha",
+          "date": "2026-12-23"
         },
         {
-          "title": "\"200 Years Away\": AI Just Stunned The Math World... And Goldman's Privorotsky Says Power Plants Could Be Next, Buy Bonds!",
-          "url": "https://www.zerohedge.com/markets/200-years-away-ai-just-stunned-math-world-and-goldmans-privorotsky-says-power-plants-could",
+          "title": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
+          "url": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
           "source": "ZeroHedge",
-          "date": "2026-12-16"
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Core PCE Inflation Hits 3-Year High, Chills S&P 500 Santa Rally (Live Coverage)",
+          "url": "https://www.investors.com/news/pce-inflation-nov-federal-reserve-rate-hike-sp-500/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -153,22 +159,22 @@
       },
       "news": [
         {
-          "title": "Treasury yields are little changed ahead of PCE inflation data",
-          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-          "source": "CNBC",
-          "date": "2026-12-23"
-        },
-        {
           "title": "Global central banks enter 2027 at different hike speeds",
           "url": "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/",
           "source": "Reuters",
           "date": "2026-12-17"
         },
         {
-          "title": "Gold Prices Fall for Second Consecutive Week as Federal Reserve Signals Further Rate Increases",
-          "url": "https://www.naturalnews.com/2026-12-21-gold-fall-second-week-federal-reserve-rate-increases.html",
-          "source": "Natural News",
-          "date": "2026-12-21"
+          "title": "Price increases kept pressure on US consumers in November",
+          "url": "https://www.bostonglobe.com/2026/12/23/business/price-increases-kept-pressure-us-consumers-november/",
+          "source": "The Boston Globe",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+          "url": "https://www.spokesman.com/stories/2026/dec/23/treasuries-steady-as-pce-inflation-affirms-outlook/",
+          "source": "Spokane Spokesman-Review",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -201,16 +207,16 @@
           "date": "2026-12-04"
         },
         {
-          "title": "The big November jobs report will be released Friday. Here's what to expect",
-          "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-          "source": "CNBC",
-          "date": "2026-12-03"
-        },
-        {
           "title": "US economy unexpectedly loses 6,000 jobs in November",
           "url": "https://signalscv.com/2026/12/us-economy-unexpectedly-loses-6000-jobs-in-november/",
           "source": "Santa Clarita Valley Signal",
           "date": "2026-12-07"
+        },
+        {
+          "title": "WRAPUP 3-US economy unexpectedly loses jobs in November; unemployment rate falls to 4.0%",
+          "url": "https://buffalonews.com/news/nation-world/business/article_ce0b5252-00b7-50ae-90bd-ea00b2269b58.html",
+          "source": "Buffalo Buffalo News",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -312,27 +318,27 @@
           "date": "2026-12-23"
         },
         {
-          "title": "2 Of The Best 12% Yields I've Ever Seen Getting Cheap",
-          "url": "https://seekingalpha.com/article/4979880-2-of-the-best-12-percent-yields-ive-ever-seen-getting-cheap",
-          "source": "Seeking Alpha",
+          "title": "US stocks rise in their last full day of trading for the week",
+          "url": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/",
+          "source": "WTOP",
           "date": "2026-12-23"
         },
         {
-          "title": "Stocks: S&P 500 clings to Santa Rally despite tech stocks like Nvidia ruining the party",
-          "url": "https://fortune.com/2026/12/23/stocks-sp-500-santa-rally-nvidia/",
-          "source": "Fortune",
+          "title": "How major US stock indexes fared Wednesday 12",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/",
+          "source": "WTOP",
           "date": "2026-12-23"
         }
       ]
     },
     "nasdaq": {
-      "value": 24745.98,
-      "date": "2026-12-22",
+      "value": 25028.96,
+      "date": "2026-12-23",
       "label": "Dec 2026",
-      "display": "24,746",
-      "reading": "Dec 2026: 24,746, up from 24,479 in Nov 2026.",
+      "display": "25,029",
+      "reading": "Dec 2026: 25,029, up from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 6.5% YTD",
+        "text": "\u2191 7.7% YTD",
         "sign": "pos"
       },
       "news": [
@@ -343,47 +349,47 @@
           "date": "2026-12-04"
         },
         {
+          "title": "US stocks gained amid tech strength and despite hot-leaning PCE data, while US and China also extended the trade truce by six months - Newsquawk Daily Asia-Pac Market Open",
+          "url": "https://www.zerohedge.com/markets/us-stocks-gained-amid-tech-strength-and-despite-hot-leaning-pce-data-while-us-and-china",
+          "source": "ZeroHedge",
+          "date": "2026-12-23"
+        },
+        {
           "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
           "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/",
           "source": "New York Post",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Dow Jones Retail Giant Amazon Poised To Hit New Buy Point",
-          "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-amazon-amnz-stock-nasdaq/",
-          "source": "Investor's Business Daily",
           "date": "2026-12-22"
         }
       ]
     },
     "dow": {
-      "value": 50106.46,
-      "date": "2026-12-23",
+      "value": 50539.15,
+      "date": "2026-12-24",
       "label": "Dec 2026",
-      "display": "50,106",
-      "reading": "Dec 2026: 50,106, down from 50,824 in Nov 2026.",
+      "display": "50,539",
+      "reading": "Dec 2026: 50,539, down from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 4.3% YTD",
+        "text": "\u2191 5.2% YTD",
         "sign": "pos"
       },
       "news": [
+        {
+          "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "How major US stock indexes fared Wednesday 12",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/",
+          "source": "WTOP",
+          "date": "2026-12-23"
+        },
         {
           "title": "Dow Jones Stocks: Nvidia, Salesforce Lead Top Picks For 2027",
           "url": "https://www.investors.com/news/dow-jones-stocks-nvidia-salesforce-lead-2027-picks/",
           "source": "Investor's Business Daily",
           "date": "2026-12-23"
-        },
-        {
-          "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-falls-nvidia-anthropic-ai-stocks-tumble-fed-inflation-data/",
-          "source": "Investor's Business Daily",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Dow Jones Retail Giant Amazon Poised To Hit New Buy Point",
-          "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-amazon-amnz-stock-nasdaq/",
-          "source": "Investor's Business Daily",
-          "date": "2026-12-22"
         }
       ]
     }
@@ -18552,7 +18558,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-22"
+        "2026-12-23"
       ],
       "values": [
         4635.24,
@@ -18698,7 +18704,7 @@
         26861.06,
         25437.0,
         24479.21,
-        24745.98
+        25028.96
       ],
       "freq": "monthly"
     },
@@ -18824,7 +18830,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-23"
+        "2026-12-24"
       ],
       "values": [
         19762.6,
@@ -18947,7 +18953,7 @@
         50906.05,
         51770.31,
         50823.73,
-        50106.46
+        50539.15
       ],
       "freq": "monthly"
     }
