@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:07:58Z",
+  "updated": "2026-12-26T00:58:35Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -28,18 +28,6 @@
           "url": "https://buffalonews.com/news/nation-world/business/article_9d17b70d-215e-5514-bb2c-4b452b3aefb2.html",
           "source": "Buffalo Buffalo News",
           "date": "2026-12-07"
-        },
-        {
-          "title": "US loses jobs in November, missing expectations ahead of Fed meeting",
-          "url": "https://www.breitbart.com/news/us-loses-jobs-in-november-missing-expectations-ahead-of-fed-meeting/",
-          "source": "Breitbart News Network",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "WRAPUP 3-US economy unexpectedly loses jobs in November; unemployment rate falls to 4.0%",
-          "url": "https://buffalonews.com/news/nation-world/business/article_ce0b5252-00b7-50ae-90bd-ea00b2269b58.html",
-          "source": "Buffalo Buffalo News",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -201,22 +189,10 @@
       },
       "news": [
         {
-          "title": "Jobs report November 2026:",
-          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-          "source": "CNBC",
-          "date": "2026-12-04"
-        },
-        {
           "title": "US economy unexpectedly loses 6,000 jobs in November",
           "url": "https://signalscv.com/2026/12/us-economy-unexpectedly-loses-6000-jobs-in-november/",
           "source": "Santa Clarita Valley Signal",
           "date": "2026-12-07"
-        },
-        {
-          "title": "WRAPUP 3-US economy unexpectedly loses jobs in November; unemployment rate falls to 4.0%",
-          "url": "https://buffalonews.com/news/nation-world/business/article_ce0b5252-00b7-50ae-90bd-ea00b2269b58.html",
-          "source": "Buffalo Buffalo News",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -291,12 +267,6 @@
           "url": "https://seekingalpha.com/article/4979555-consumer-sentiment-jumps-to-10-month-high-in-december",
           "source": "Seeking Alpha",
           "date": "2026-12-22"
-        },
-        {
-          "title": "Consumer Sentiment Climbs To 10-Month High In December",
-          "url": "https://seekingalpha.com/article/4975032-consumer-sentiment-climbs-to-10-month-high-in-december",
-          "source": "Seeking Alpha",
-          "date": "2026-12-05"
         }
       ]
     },
@@ -312,42 +282,36 @@
       },
       "news": [
         {
-          "title": "What\u2019s likely to move the market",
-          "url": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-          "source": "CNBC",
-          "date": "2026-12-23"
+          "title": "US stocks rise to the finish of a second straight winning week",
+          "url": "https://wtop.com/world/2026/12/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+          "source": "WTOP",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "2 Of My Top Dividend Stocks For 2027",
+          "url": "https://seekingalpha.com/article/4980220-2-of-my-top-dividend-stocks-for-2027",
+          "source": "Seeking Alpha",
+          "date": "2026-12-24"
         },
         {
           "title": "US stocks rise in their last full day of trading for the week",
           "url": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/",
           "source": "WTOP",
           "date": "2026-12-23"
-        },
-        {
-          "title": "How major US stock indexes fared Wednesday 12",
-          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/",
-          "source": "WTOP",
-          "date": "2026-12-23"
         }
       ]
     },
     "nasdaq": {
-      "value": 25028.96,
-      "date": "2026-12-23",
+      "value": 25187.15,
+      "date": "2026-12-24",
       "label": "Dec 2026",
-      "display": "25,029",
-      "reading": "Dec 2026: 25,029, up from 24,479 in Nov 2026.",
+      "display": "25,187",
+      "reading": "Dec 2026: 25,187, up from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 7.7% YTD",
+        "text": "\u2191 8.4% YTD",
         "sign": "pos"
       },
       "news": [
-        {
-          "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-          "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-          "source": "CNBC",
-          "date": "2026-12-04"
-        },
         {
           "title": "US stocks gained amid tech strength and despite hot-leaning PCE data, while US and China also extended the trade truce by six months - Newsquawk Daily Asia-Pac Market Open",
           "url": "https://www.zerohedge.com/markets/us-stocks-gained-amid-tech-strength-and-despite-hot-leaning-pce-data-while-us-and-china",
@@ -358,6 +322,12 @@
           "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
           "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/",
           "source": "New York Post",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Dow Jones Retail Giant Amazon Poised To Hit New Buy Point",
+          "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-amazon-amnz-stock-nasdaq/",
+          "source": "Investor's Business Daily",
           "date": "2026-12-22"
         }
       ]
@@ -374,6 +344,12 @@
       },
       "news": [
         {
+          "title": "Dow Jones Futures: Market Makes Bullish Move Into Christmas; Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-into-christmas-amazon-spacex-visa-near-buy-points/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-24"
+        },
+        {
           "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
           "source": "Investor's Business Daily",
@@ -383,12 +359,6 @@
           "title": "How major US stock indexes fared Wednesday 12",
           "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/",
           "source": "WTOP",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Dow Jones Stocks: Nvidia, Salesforce Lead Top Picks For 2027",
-          "url": "https://www.investors.com/news/dow-jones-stocks-nvidia-salesforce-lead-2027-picks/",
-          "source": "Investor's Business Daily",
           "date": "2026-12-23"
         }
       ]
@@ -18558,7 +18528,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-23"
+        "2026-12-24"
       ],
       "values": [
         4635.24,
@@ -18704,7 +18674,7 @@
         26861.06,
         25437.0,
         24479.21,
-        25028.96
+        25187.15
       ],
       "freq": "monthly"
     },
