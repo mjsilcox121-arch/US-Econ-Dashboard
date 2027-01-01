@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:31:45Z",
+  "updated": "2027-01-01T01:48:59Z",
   "metrics": {
     "gdp": {
       "value": 4.3,
@@ -35,12 +35,6 @@
       },
       "news": [
         {
-          "title": "Here's the inflation breakdown for November 2026 - in one chart",
-          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-          "source": "CNBC",
-          "date": "2026-12-10"
-        },
-        {
           "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
           "url": "https://www.europesays.com/3459072/",
           "source": "EUROPE SAYS",
@@ -51,6 +45,12 @@
           "url": "https://abc17news.com/stacker-business-economy/2026/12/15/christmas-inflation-2026-gifts-up-4-3-holiday-travel-up-21/",
           "source": "ABC17News.com",
           "date": "2026-12-15"
+        },
+        {
+          "title": "Consumer Price Index: Inflation At 3.7% In November",
+          "url": "https://seekingalpha.com/article/4976958-consumer-price-index-inflation-at-3-7-percent-in-november",
+          "source": "Seeking Alpha",
+          "date": "2026-12-11"
         }
       ]
     },
@@ -129,7 +129,7 @@
     },
     "ffr": {
       "value": 4.14,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "label": "Dec 2026",
       "display": "4.14%",
       "reading": "Dec 2026: 4.14%, unchanged from 4.14% in Dec 2026 \u2014 its highest reading in 12 months.",
@@ -139,33 +139,33 @@
       },
       "news": [
         {
-          "title": "Global central banks enter 2027 at different hike speeds",
-          "url": "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/",
-          "source": "Reuters",
-          "date": "2026-12-17"
+          "title": "Fed Minutes Signal Potential for Larger Rate Hikes",
+          "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+          "source": "Cointelegraph",
+          "date": "2026-12-30"
         },
         {
-          "title": "Gold suffers worst year since 2013, Bitcoin heads for second consecutive annual loss",
-          "url": "https://www.naturalnews.com/2026-12-29-gold-worst-year-bitcoin-second-consecutive-annual-loss.html",
-          "source": "Natural News",
-          "date": "2026-12-29"
+          "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+          "url": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher",
+          "source": "Fox Business",
+          "date": "2026-12-31"
         },
         {
-          "title": "How did the U.S. economy perform in 2026?",
-          "url": "https://www.deseret.com/business/2026/12/29/donald-trump-us-economy-affordability-crisis-housing-inflation-gas-prices-jobs-groceries-iran-war/",
-          "source": "Salt Lake City Deseret News",
-          "date": "2026-12-29"
+          "title": "Fed Minutes Showed Continued Hawkishness From Policymakers. Stocks Fell For The Third Day in a Row.",
+          "url": "https://www.ibtimes.com/stocks-fall-fed-minutes-further-rate-hikes-3811453",
+          "source": "International Business Times",
+          "date": "2026-12-30"
         }
       ]
     },
     "ten": {
-      "value": 5.07,
-      "date": "2026-12-29",
+      "value": 5.06,
+      "date": "2026-12-30",
       "label": "Dec 2026",
-      "display": "5.07%",
-      "reading": "Dec 2026: 5.07%, up from 5.04% in Dec 2026 \u2014 its highest reading in 12 months.",
+      "display": "5.06%",
+      "reading": "Dec 2026: 5.06%, down from 5.07% in Dec 2026.",
       "change": {
-        "text": "\u2191 from 5.04%",
+        "text": "\u2193 from 5.07%",
         "sign": "flat"
       }
     },
@@ -263,44 +263,44 @@
       ]
     },
     "sp500": {
-      "value": 7393.4,
-      "date": "2026-12-29",
+      "value": 7331.44,
+      "date": "2026-12-30",
       "label": "Dec 2026",
-      "display": "7,393",
-      "reading": "Dec 2026: 7,393, up from 7,345 in Nov 2026.",
+      "display": "7,331",
+      "reading": "Dec 2026: 7,331, down from 7,345 in Nov 2026.",
       "change": {
-        "text": "\u2191 8.0% YTD",
+        "text": "\u2191 7.1% YTD",
         "sign": "pos"
       },
       "news": [
         {
-          "title": "How major US stock indexes fared Tuesday 12",
-          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/",
-          "source": "WTOP",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
-          "url": "https://wtop.com/world/2026/12/asian-shares-advance-despite-losses-in-u-s-technology-stocks-after-strikes-on-cuba/",
-          "source": "WTOP",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "S&P 500 Stocks: 10 That Analysts Dislike Most For 2027",
-          "url": "https://www.investors.com/news/sp500-stocks-top-ten-analysts-dislike/",
+          "title": "12 Stocks Turn $100,000 Into $68.4 Million In 12 Months",
+          "url": "https://www.investors.com/etfs-and-funds/sectors/sp500-stocks-turn-100000-into-in-12-months-2016/",
           "source": "Investor's Business Daily",
-          "date": "2026-12-29"
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Three ways munis could beat the S&P 500 in 2027",
+          "url": "https://nypost.com/2026/12/30/business/three-ways-munis-could-beat-the-sp-500-in-2027/",
+          "source": "New York Post",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "2027 Outlook: The Bull Market Turns 5 On Disinflation And A Fed Pivot",
+          "url": "https://seekingalpha.com/article/4981083-2027-outlook-the-bull-market-turns-five-on-disinflation-and-a-fed-pivot",
+          "source": "Seeking Alpha",
+          "date": "2026-12-30"
         }
       ]
     },
     "nasdaq": {
-      "value": 24936.33,
-      "date": "2026-12-29",
+      "value": 24729.82,
+      "date": "2026-12-30",
       "label": "Dec 2026",
-      "display": "24,936",
-      "reading": "Dec 2026: 24,936, up from 24,479 in Nov 2026.",
+      "display": "24,730",
+      "reading": "Dec 2026: 24,730, up from 24,479 in Nov 2026.",
       "change": {
-        "text": "\u2191 7.3% YTD",
+        "text": "\u2191 6.4% YTD",
         "sign": "pos"
       },
       "news": [
@@ -325,16 +325,22 @@
       ]
     },
     "dow": {
-      "value": 49962.51,
-      "date": "2026-12-30",
+      "value": 49520.78,
+      "date": "2026-12-31",
       "label": "Dec 2026",
-      "display": "49,963",
-      "reading": "Dec 2026: 49,963, down from 50,824 in Nov 2026.",
+      "display": "49,521",
+      "reading": "Dec 2026: 49,521, down from 50,824 in Nov 2026.",
       "change": {
-        "text": "\u2191 4.0% YTD",
+        "text": "\u2191 3.0% YTD",
         "sign": "pos"
       },
       "news": [
+        {
+          "title": "5 Best Dow Jones Stocks Of 2026. 5 Lessons For Investors.",
+          "url": "https://www.investors.com/news/best-dow-jones-stocks-2026-cisco-amgen-chevron-coca-cola-travelers/",
+          "source": "Investor's Business Daily",
+          "date": "2026-12-30"
+        },
         {
           "title": "Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq-trump-cuba/",
@@ -346,12 +352,6 @@
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-into-christmas-amazon-spacex-visa-near-buy-points/",
           "source": "Investor's Business Daily",
           "date": "2026-12-24"
-        },
-        {
-          "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
-          "source": "Investor's Business Daily",
-          "date": "2026-12-23"
         }
       ]
     }
@@ -6295,7 +6295,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "values": [
         0.06,
@@ -10678,6 +10679,7 @@
         4.14,
         4.14,
         4.14,
+        4.14,
         4.14
       ],
       "freq": "monthly"
@@ -13681,7 +13683,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "values": [
         2.12,
@@ -16681,7 +16684,8 @@
         5.03,
         5.04,
         5.04,
-        5.07
+        5.07,
+        5.06
       ],
       "freq": "monthly"
     },
@@ -18150,7 +18154,6 @@
     },
     "sp500": {
       "dates": [
-        "2016-12-30",
         "2017-01-31",
         "2017-02-28",
         "2017-03-31",
@@ -18270,10 +18273,9 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "values": [
-        2238.83,
         2278.87,
         2363.64,
         2362.72,
@@ -18393,7 +18395,7 @@
         7651.54,
         7580.07,
         7344.73,
-        7393.4
+        7331.44
       ],
       "freq": "monthly"
     },
@@ -18542,7 +18544,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "values": [
         4635.24,
@@ -18688,7 +18690,7 @@
         26861.06,
         25437.0,
         24479.21,
-        24936.33
+        24729.82
       ],
       "freq": "monthly"
     },
@@ -18813,7 +18815,7 @@
         "2026-09-30",
         "2026-10-30",
         "2026-11-30",
-        "2026-12-30"
+        "2026-12-31"
       ],
       "values": [
         19864.09,
@@ -18935,7 +18937,7 @@
         50906.05,
         51770.31,
         50823.73,
-        49962.51
+        49520.78
       ],
       "freq": "monthly"
     }
